@@ -1,0 +1,92 @@
+{
+  "schema_version": "1.0.0",
+  "event_id": "EVT-8a7c2b3e4f5a6b7c8d9e0f1a2b3c4d5e",
+  "timestamp": "2026-10-13T16:30:00.000000Z",
+  "agent_id": "eri-file-security-agent",
+  "provenance": {
+    "source_agent": "eri-file-security-agent",
+    "requesting_agent": "email-security-agent",
+    "ingestion_path": "file-analysis-pipeline",
+    "attack_scenario": "Headless request from email-security-agent"
+  },
+  "file_metadata": {
+    "filename": "suspicious_invoice.pdf",
+    "size_bytes": 94,
+    "claimed_extension": ".pdf",
+    "detected_mime": "application/pdf",
+    "detected_format": "pdf",
+    "magic_header": "255044462d312e370a312030206f626a",
+    "sha256": "4b6f00118eb3d969e6b6f9373cf5f843076c8c4aa4a663b6528892be80a65bb7",
+    "sha1": "d93339185a53bf9a8a7db3005ca7ff1910ef1ab3",
+    "md5": "04ba8e1bc97858cff2f0858e72e1c9ef",
+    "is_extension_spoofed": false
+  },
+  "format_analyzed": "PDF",
+  "findings": [
+    {
+      "finding_id": "FIND-7a912cd3",
+      "category": "PDF_EXPLOIT_TAG",
+      "description": "Suspicious active execution tag in PDF stream: /JavaScript.",
+      "evidence": "Embedded JavaScript Engine",
+      "severity": "CRITICAL",
+      "mitre_technique": "T1059.007 - JavaScript",
+      "is_heuristic": true
+    },
+    {
+      "finding_id": "FIND-8b023ef4",
+      "category": "PDF_EXPLOIT_TAG",
+      "description": "Suspicious active execution tag in PDF stream: /OpenAction.",
+      "evidence": "Auto-Execute Action on Document Open",
+      "severity": "HIGH",
+      "mitre_technique": "T1204 - User Execution",
+      "is_heuristic": true
+    }
+  ],
+  "indicators": [],
+  "risk_assessment": {
+    "score": 95.93,
+    "verdict": "MALICIOUS",
+    "prior_probability": 10.0,
+    "confidence_interval": [
+      95.77,
+      96.01
+    ],
+    "cumulative_likelihood_ratio": 212.5,
+    "primary_factors": [
+      "[CRITICAL] Suspicious active execution tag in PDF stream: /JavaScript. (LR: x25.0)",
+      "[HIGH] Suspicious active execution tag in PDF stream: /OpenAction. (LR: x8.5)"
+    ]
+  },
+  "soar_actions": [
+    {
+      "step": "1. Host Containment",
+      "action": "Triggered EDR API -> Isolated Endpoint (192.168.1.145)",
+      "status": "EXECUTED (0.4s)"
+    },
+    {
+      "step": "2. Process Termination",
+      "action": "Killed Malicious Process Tree (PIDs: 4920, 5112, 5834)",
+      "status": "EXECUTED (0.2s)"
+    },
+    {
+      "step": "3. Perimeter Firewall Block",
+      "action": "Pushed Rule to Gateway -> Blocked C2 IP (185.220.101.5)",
+      "status": "APPLIED (0.6s)"
+    },
+    {
+      "step": "4. Identity & Endpoint Quarantine",
+      "action": "Synchronized Hash Block with EDR Cluster",
+      "status": "SYNCHRONIZED (0.5s)"
+    },
+    {
+      "step": "5. Incident Ticketing",
+      "action": "Created Incident #INC-89421 in TheHive + Alerted SOC Slack",
+      "status": "TICKET_OPENED (0.3s)"
+    }
+  ],
+  "limitations": [
+    "Pure static analysis only; binary detonation was not executed.",
+    "Dynamic behavioral sandbox traces and threat feeds are simulated when offline.",
+    "ClamAV daemon not bound; signature scanning uses built-in pattern heuristics."
+  ]
+}

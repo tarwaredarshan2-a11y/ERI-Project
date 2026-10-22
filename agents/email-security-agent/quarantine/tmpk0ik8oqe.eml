@@ -1,0 +1,133 @@
+Delivered-To: sameerthakur3490@gmail.com
+Received: by 2002:a2e:b80f:0:b0:3a1:1b39:4391 with SMTP id u15csp1166367ljo;
+        Sun, 16 Aug 2026 04:26:41 -0700 (PDT)
+X-Received: by 2002:ac8:5911:0:b0:517:580c:bcd3 with SMTP id d75a77b69052e-52d85432d1fmr197627711cf.19.1786879601604;
+        Sun, 16 Aug 2026 04:26:41 -0700 (PDT)
+ARC-Seal: i=2; a=rsa-sha256; t=1786879601; cv=pass;
+        d=google.com; s=arc-20260327;
+        b=kqU3w0Mvx1lw0Z0pPuSRIT65dw1OVbHZn2UFwMXOCs6GMCkcchRf44gK/2gJy55RPv
+         lsVe0/4rHezgQ3P2oWoK6gp3ugrbfcSV/180wVAORh0BuqddMYDLITkzo3KyFpZnxWDI
+         nzNxAhwUwGjLMkPpBRy+3Un3x6cQ7j+nLxq3WhPQLkgVHgD9yO8fbT46Roe7cyZWASWe
+         KWY7dNx6DHGwio2deIiFdwcM7sryEIcLGi75m2KeKw+JD2V2qqLu/p+2GQvX//PZQMNR
+         IbveypC+X0vkyzpKfIaBDUBxGRG46ZYJAJY7j59lElnoFfs+c6guuARxYyd3m5hu6O69
+         jl1A==
+ARC-Message-Signature: i=2; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20260327;
+        h=to:subject:message-id:date:from:mime-version:dkim-signature;
+        bh=jHc5Vh6d8sqi14rQvCABIRXJEhXdhnZioTjrmS7NWLs=;
+        fh=cjw499pIL/QhwqYAacfKnQtriHxwzP/TW52MMRCTHyc=;
+        b=MTOqw0kvHQDCLsQMtBPA73ffSF5e8EyREoodHsENOgzqAJphm3Dg9pU+GIuFJFPCKr
+         UkLjXVlOYp9AmjdzK3+eZS8EqH/EwSU63ksFTGJdqGW4lhTCpuF7R3rBTYUfJya3/vN/
+         AVZtrkE8j1UeQ/xvXF9TwhXLR5BbaZqI5+gJaG9yN2dENJuyfjM9iC8ZRVkIroFzRF7b
+         vXlqV0gFt6ftJgDasYVFz/EjZ5i3OJtANbr65M3mt8svE/7SRQJJG/Gqpr9O3sKZ/Roc
+         HP5WOx3/F3WkJ5B7e2oHcY3bFSuHVKSOyke3l08sMfZZcqJNK2bwWr7+DEzv8cnoeNcR
+         3e4A==;
+        dara=google.com
+ARC-Authentication-Results: i=2; mx.google.com;
+       dkim=pass header.i=@gmail.com header.s=20251104 header.b=ApaRa0t3;
+       arc=pass (i=1);
+       spf=pass (google.com: domain of stv242738@gmail.com designates 209.85.220.41 as permitted sender) smtp.mailfrom=stv242738@gmail.com;
+       dmarc=pass (p=NONE sp=QUARANTINE dis=NONE) header.from=gmail.com;
+       dara=pass header.i=@gmail.com
+Return-Path: <stv242738@gmail.com>
+Received: from mail-sor-f41.google.com (mail-sor-f41.google.com. [209.85.220.41])
+        by mx.google.com with SMTPS id 6a1803df08f44-90a9218cd88sor19775786d6.3.2026.08.16.04.26.41
+        for <sameerthakur3490@gmail.com>
+        (Google Transport Security);
+        Sun, 16 Aug 2026 04:26:41 -0700 (PDT)
+Received-SPF: pass (google.com: domain of stv242738@gmail.com designates 209.85.220.41 as permitted sender) client-ip=209.85.220.41;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@gmail.com header.s=20251104 header.b=ApaRa0t3;
+       arc=pass (i=1);
+       spf=pass (google.com: domain of stv242738@gmail.com designates 209.85.220.41 as permitted sender) smtp.mailfrom=stv242738@gmail.com;
+       dmarc=pass (p=NONE sp=QUARANTINE dis=NONE) header.from=gmail.com;
+       dara=pass header.i=@gmail.com
+ARC-Seal: i=1; a=rsa-sha256; t=1786879601; cv=none;
+        d=google.com; s=arc-20260327;
+        b=iLNuQs2F86AR0xx/RdusU/veyx4wBMcdsmEKyBeVYpxt84rgglWBXFvxjcD63buclo
+         WVVB9u2YrN9/ujLE2jNq30hFW2iv8uQlSxVzsEOOSZaHYENrr28TuC+Xz90JQhaQqOpD
+         f3miGL8xhfqR3gp5v2lZwI4qADTORqgejIZXvDXE1mCDlSsT+6ryygEly1JolkfLr2m6
+         3clFYZhz0eUGm88UuaTtp+++8wfFf753uvyWG2IQqoVWw21HQHguWJZd3L6SakHY/qcO
+         fLmXxYML/FSvZB1Pi01KpKTZyj7g1PdWU+zli+L29/jwf4XAUVszz3VR+MQxSx8dfbCS
+         pekA==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20260327;
+        h=to:subject:message-id:date:from:mime-version:dkim-signature;
+        bh=jHc5Vh6d8sqi14rQvCABIRXJEhXdhnZioTjrmS7NWLs=;
+        fh=cjw499pIL/QhwqYAacfKnQtriHxwzP/TW52MMRCTHyc=;
+        b=mqAaIYQalXaB7xyXvwX3UaJHuADh8WQ+bTePehBdaxnzPDJ3Q8BnUFr0m7Z36T4Dt9
+         Tf/X9XUuLuNYHa5MGHKauglYMeBY4l0a9sP4uZ9T2qZFJA+bOANceAGXCNRTUCb4MziB
+         qbWGzaEVncFxQYAfaJIQarhO2CXzpJo6gPSmYwTY/lYLnBg0xVDvgwouhnGrJ46bvcVl
+         vdQ5RPddRe0VvQCpKsxJEL3cFVb8qokHu5WFA47L3uL5fzMiz33e9ysuvPH6Dww0kyFA
+         6N0xHtTeFhCq5KgGWS7Hau7MEiE6tNkGZ3yVoWUZ9qhkJ5G/uKGXX2uWWmWwIMtVO9Rf
+         qFkA==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com; arc=none
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=gmail.com; s=20251104; t=1786879601; x=1787484401; dara=google.com;
+        h=content-type:to:subject:message-id:date:from:mime-version:from:to
+         :cc:subject:date:message-id:reply-to:content-type;
+        bh=jHc5Vh6d8sqi14rQvCABIRXJEhXdhnZioTjrmS7NWLs=;
+        b=ApaRa0t3iUSSyNtGufojq44FEwEWavXcop7bjNjVOZyhRZ3A28msUynck3Z+YCStOu
+         OU5+g30LfQhJSfbYB6KjCTXj06W6Rj/p6m/QRNMF47ivJoK7YFVx0OV/JfhV9muN0kZV
+         b3v26B85BrUu6kcxmBKFp7d326NSgXjGdTGz88fWcqK6IqY3929unSjXrDp976jhOaZK
+         kMFWKYEvxNRhWyJuFcmeAyz1cP7amB2wVLY6a7qWl0mYBKA72ugoz00qe5bdORi1oSGB
+         8fWLE3Th+iX+WAriEDNHmkbeAl3vdwCYUusvKIcGnTGtSBZLqvSOnGztHYfmYjVRwY08
+         +9xg==
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=1e100.net; s=20251104; t=1786879601; x=1787484401;
+        h=content-type:to:subject:message-id:date:from:mime-version:x-gm-gg
+         :x-gm-message-state:from:to:cc:subject:date:message-id:reply-to
+         :content-type;
+        bh=jHc5Vh6d8sqi14rQvCABIRXJEhXdhnZioTjrmS7NWLs=;
+        b=jlC6aiVqblMDXlbF/+nDaiB073KzJLqOz1VFrN3KT87OYWS5jX8/OrK5L05Q+NoKHz
+         qPQ0ouDXiqGnY7GGveUb71CaQjKBHWyWGHW8x32GreFVELluBhcMwEv1rPIy4+EpUBro
+         JOV21vm2TN/GDAxp+dHUD6opsxOgLLH4Jg5LDvx6Oie2AEW8oOSnzLaiXcXhsiaRsjVl
+         R9CocDEZwDguUey1sOTrq1rT0EHtkYYNLJmHZgWuYzFgk/z0GM60ih7Z9B++LATR+cUd
+         EqDV6zXb1bSvP/6ZvyHyUL5HhR6Z+zN54XNxs+bpwwwpwTkHf7yxfp40l3QkqFFVU9Mx
+         oIOw==
+X-Gm-Message-State: AOJu0YyqXZQ+k5ka5VOpQWOtYn5RdvZs+iFmVVkFlNc48n5oc0Eyt5fm
+	7Wve+Mw0GaG1F5ccd/BuDvFq0Ol8HeEyLztWHrXq2+Ja04czUmlx9D/7Aw4IBPvvCdhks2CagGX
+	MrMJMqJPkeQbLa39bSEwe+3tzT4Uy89W4Hh9G62M=
+X-Gm-Gg: AR+sD13HQ2sBi8GbBViaVtrNQM4FFItrDmeeUcWgGxK0cR1n2fXPcjrDgr05dyA4rwE
+	NYqyqbtU7yJW1VSbDkR9TnuTBaXJOBzdISuBPJJrCq4b7dLU2dlhOajPxEwUmWhFyF8BQtpEyhP
+	uLTMTnZIPeDScikZ1KFKVWKvCmrXGpKF3+hi6RVMsZG1Kb7+TYCAqyvbRezf3OF8hvtqCVPuIGh
+	txj2Jot0D1fzs8xm20TXTTLt/Vr2PD+SB8dKAcm56doupXdwlcTI7QKi5Fz70BikVpkYGS1pjli
+	MVHaMSjB1UekOIKuC+rZZ0RmiWYySuhviplxCXNhzdBUNBTRXA3u3h4Q
+X-Received: by 2002:a05:6214:3211:b0:8fb:81c5:7997 with SMTP id
+ 6a1803df08f44-90a91ea8449mr215845466d6.31.1786879600911; Sun, 16 Aug 2026
+ 04:26:40 -0700 (PDT)
+MIME-Version: 1.0
+From: Sameer Thakur <stv242738@gmail.com>
+Date: Sun, 16 Aug 2026 16:56:29 +0530
+X-Gm-Features: AcwNN1W3GpETxJaQo92dhd7SxY1L7MrZbdVOZcWTkImSjictML4OCpZMo8UeACg
+Message-ID: <CAMDec8VTkOyyvZ10M-BF6jgxnvE4ShCNiDp_3-TC_u-Erbcr6g@mail.gmail.com>
+Subject: URGENT SECURITY ALERT - Verify Your Account
+To: Sameer Thakur <sameerthakur3490@gmail.com>
+Content-Type: multipart/alternative; boundary="000000000000de6a1006592853b1"
+
+--000000000000de6a1006592853b1
+Content-Type: text/plain; charset="UTF-8"
+
+Dear Customer,
+
+Your account will be suspended within 24 hours.
+
+Please verify your account immediately.
+
+Please enter your username and password to continue.
+
+http://paytm-security-example.com/login
+
+Regards,
+Security Team
+
+--000000000000de6a1006592853b1
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+<div dir=3D"ltr">Dear Customer,<br><br>Your account will be suspended withi=
+n 24 hours.<br><br>Please verify your account immediately.<br><br>Please en=
+ter your username and password to continue.<br><br><a href=3D"http://paytm-=
+security-example.com/login">http://paytm-security-example.com/login</a><br>=
+<br>Regards,<br>Security Team</div>
+
+--000000000000de6a1006592853b1--

@@ -1,0 +1,1002 @@
+Delivered-To: sameerthakur3490@gmail.com
+Received: by 2002:a2e:9dd4:0:b0:39f:6888:f085 with SMTP id x20csp3981342ljj;
+        Tue, 4 Aug 2026 10:05:02 -0700 (PDT)
+X-Received: by 2002:a17:903:38cc:b0:2cf:dcd4:c646 with SMTP id d9443c01a7336-2d0caa14182mr2110245ad.33.1785863102419;
+        Tue, 04 Aug 2026 10:05:02 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1785863102; cv=none;
+        d=google.com; s=arc-20260327;
+        b=sXKgde5pNiZEf5NHnBwroGO/kRdY7UlQKN1pvtaPIJHrplemXWbsVMwmmBIVUWY0Rl
+         QnO5H38Gl8tbMZ/r4gkQlH4/1WlPl5lcmHrTrYFtLet6tXvEkpnxvlDHeXR84WTQ0J6M
+         6wPYCtSya0lN5ugce0/p0pcOUh2cTALZ9RYg34DICTxFzQGauGHvuBihBwLrl2mkJDUt
+         Q65UJr3UhYBugTp7OvZa7pbwpO6SFyhocsQHA1x8gQEDvR8u/NVlMqzg4SaNCjSsdz6b
+         SK9u5dl0g6v1gwESbJIdYRhF7HaM4TV9lUkG3BI3NK7sSKak1b3QAlrTxQuQPaf44F+9
+         zNgw==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20260327;
+        h=list-unsubscribe-post:feedback-id:list-unsubscribe
+         :content-transfer-encoding:mime-version:message-id:subject:from:to
+         :date:dkim-signature:dkim-signature;
+        bh=Xa1nSD9xtU8yuvrOs3c1pzcnB+hW7PQu0vi5IZTXWOk=;
+        fh=B/diRvZ0SQxB9v8IQQrwWvCVeSjKFB24Aaq9SJ1xtuY=;
+        b=Ir1NAtTCCg7dzQzP8XisKjNHw3hNMznEPRcEJDFYQDAGDA8BDQiXw5IXBp2xgI+9rF
+         TvQYEouIxD91QQiOm8gLN05C9iRKP8IOx4a3W8murlF7OdC5SdZTQ0ZwOJRnYGEoqB5x
+         BT697+/iimd9PnpjnhNuJPRK6EbEH/hagS76PiQ6cJI6Uz/2SIVSitaS4bxSbCyHvxTH
+         iavGcSfEdvWh8+eESVTE0NpokceTWu1qzr6OOS+YE/fgXjLzHomdiitheLGpSTcuPa/Q
+         86aThVM87TQb6aQximJY3KZ1BH0IUltzFGA2HSFArLOWD0woqnveah8DQ5uWCGIbASmZ
+         NeAA==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@bseindia.in header.s=nc2048 header.b=ltwc0PhX;
+       dkim=pass header.i=@env.etransmail.com header.s=fnc header.b=pGByhuY3;
+       spf=pass (google.com: domain of 17857827823881847-14654-1-gmail.com@delivery.bseindia.in designates 175.158.74.120 as permitted sender) smtp.mailfrom=17857827823881847-14654-1-gmail.com@delivery.bseindia.in;
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=bseindia.in
+Return-Path: <17857827823881847-14654-1-gmail.com@delivery.bseindia.in>
+Received: from mail-74-120-dc.etransmail.com (mail-74-120-dc.etransmail.com. [175.158.74.120])
+        by mx.google.com with ESMTPS id d9443c01a7336-2d0aa22cdbdsi36832375ad.35.2026.08.04.10.05.01
+        for <sameerthakur3490@gmail.com>
+        (version=TLS1_3 cipher=TLS_AES_256_GCM_SHA384 bits=256/256);
+        Tue, 04 Aug 2026 10:05:02 -0700 (PDT)
+Received-SPF: pass (google.com: domain of 17857827823881847-14654-1-gmail.com@delivery.bseindia.in designates 175.158.74.120 as permitted sender) client-ip=175.158.74.120;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@bseindia.in header.s=nc2048 header.b=ltwc0PhX;
+       dkim=pass header.i=@env.etransmail.com header.s=fnc header.b=pGByhuY3;
+       spf=pass (google.com: domain of 17857827823881847-14654-1-gmail.com@delivery.bseindia.in designates 175.158.74.120 as permitted sender) smtp.mailfrom=17857827823881847-14654-1-gmail.com@delivery.bseindia.in;
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=bseindia.in
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+	d=bseindia.in; s=nc2048;
+	h=list-unsubscribe-post:feedback-id:list-unsubscribe:content-transfer-encoding:
+	 content-type:mime-version:message-id:subject:from:to:from:to:subject;
+	bh=Xa1nSD9xtU8yuvrOs3c1pzcnB+hW7PQu0vi5IZTXWOk=;
+	b=ltwc0PhX6LKgiIDmvz6CUtdF4RiJ/+InBfVwKDE8O6TO3xYNoMqZpo4yoUvqDQez7H8Qw7sstI1xv
+	 2bb7qp5ubM+5MeU3fO9doPZ2YCUKTcOSb8mcUKBc5NkQR63PZXvMyzi40NoMZmw+BRgQ82R2sl4LPz
+	 wJKJ0tvzRBjYAX0eKP5rF5Rzpmuq+SIAhYuGq4DU4wCa2HcvW/vuDFQPwWZbOVuKADXLpJOR1FsL1Y
+	 /dkJpZUOH5OkKK3xzeX+zZmAPEG51vHeivESCZuVx1jssPVV4ddgFvrRf+9/fpg1LTz7ibVwSdKAJr
+	 qcfr/F2Cywf80h3XB3hyj9L1sEpc5/w==
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+	d=env.etransmail.com; s=fnc;
+	h=list-unsubscribe-post:feedback-id:list-unsubscribe:content-transfer-encoding:
+	 content-type:mime-version:message-id:subject:from:to:from:to:subject;
+	bh=Xa1nSD9xtU8yuvrOs3c1pzcnB+hW7PQu0vi5IZTXWOk=;
+	b=pGByhuY30GBL/zd7uTkrCMn734WJg1Bgzrc4hmxY8V0jQMP+hF4qwt+1h91FR/l4+/shOJL7GJVaR
+	 41dYV3McEa4p12c74nsX7nB4GlZI9LClqgDrCm9SpyWl+WFWIDF7Gx/6iKXv/fRC8/CdCIan1RQEkq
+	 OC4Ggw1fz2qK6i4A=
+Date: Tue, 04 Aug 2026 22:35:01 +0530
+To: SAMEERTHAKUR3490@GMAIL.COM
+From: =?UTF-8?B?QlNFIEFMRVJUUw==?= <info@bseindia.in>
+Subject: =?UTF-8?B?RnVuZHMgLyBTZWN1cml0aWVzIEJhbGFuY2U=?=
+Message-Id: <wugfis17857827823881847@bseindia.in>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="_----------=_17858631002611788262"
+Content-Transfer-Encoding: binary
+List-Unsubscribe: <https://delivery.bseindia.in/XVRLHNKFZK?id=14654=Mx5UAlINAgcCTRIUGBQQRkUYQkUVQRQRQhkTQkYZRERGQkQSQxkUEhYREhQYFBBGRQgeFlQMUVQQTVsDDUwWV1JbVHIEVFVbWh9RW1VIAVFdDVVdB1YMA1EBC1NeDVMYDhYQQhADGx1SVF5dTlFCH0taEQBcD1BYAxdaDElhMjYqKip5JWN/DV9VTkIL>, <mailto:17857827823881847-14654-fncunsub@usub.ftrans01.com?subject=Unsubscribe>
+Feedback-Id: 14654:202608:1:falconide
+X-Fncid: 14654-17857827823881847-0
+X-Injtime: 1785863100
+X-Traffic-Type: 14654-2
+X-Mailer: NetcoreCloud Mailer
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+
+This is a multi-part message in MIME format.
+
+--_----------=_17858631002611788262
+Content-Transfer-Encoding: binary
+Content-Type: multipart/alternative; boundary="_----------=_17858631002611788263"
+MIME-Version: 1.0
+Date: Tue, 4 Aug 2026 22:35:00 +0530
+
+This is a multi-part message in MIME format.
+
+--_----------=_17858631002611788263
+Content-Disposition: inline
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/plain; charset="utf-8"
+
+=0D
+=0D
+ =0D
+  =0D
+  =0D
+  =0D
+  =0D
+   =0D
+  =0D
+  =0D
+ =0D
+ =0D
+  =0D
+	=0D
+		=0D
+			Dear Investor,=0D
+		=0D
+		=0D
+		=0D
+			=C2=A0=0D
+		=0D
+		=0D
+			With reference to BSE notices 20210922-64 dated September 22, 2021 and 2=
+0211022-44 dated October 22, 2021, Stock Brokers are required to upload seg=
+regation and monitoring of collateral at client level on daily basis.=0D
+		=0D
+		=0D
+			=C2=A0=0D
+		=0D
+		=0D
+			=0D
+			Your Stockbroker UPSTOX SECURITIES PVT. LTD. has reported the details of=
+ Funds balance and Securities balance as on 25/07/2026 to Clearing Corporat=
+ions, is attached.=0D
+			=0D
+		=0D
+		=0D
+			Please follow the procedure given below for opening the attachment:=0D
+		=0D
+		=0D
+			=C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A01. Click on the attachment provided wi=
+th this email.=0D
+			=C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A02. You will be prompted for your passw=
+ord.=0D
+			=C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A03. The password is your PAN in upper c=
+ase=0D
+		=0D
+		=0D
+			=C2=A0=0D
+		=0D
+		=0D
+			=0D
+			Please note that negative number in the file represents debit balance/ba=
+lance payable by you. Also, the funds and securities balances provided are =
+what is maintained with your broker and does not include balance in your pe=
+rsonal bank account and demat account.=0D
+			=0D
+		=0D
+		=0D
+			Yours faithfully,=0D
+		=0D
+		=0D
+			=C2=A0=0D
+		=0D
+		=0D
+		=0D
+			BSE Limited=0D
+		=0D
+		=0D
+			=C2=A0=0D
+		=0D
+		=0D
+			In case you find any discrepancy, we advise you to take up the matter im=
+mediately with your member. You may contact your stock broker at COMPLIANCE=
+@RKSV.IN or 02261309999. =C2=A0=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=A0=C2=A0=C2=A0=
+ =C2=A0=C2=A0=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=A0=C2=A0=C2=
+=A0 =C2=A0=0D
+		=0D
+		=0D
+			 =0D
+		=0D
+		=0D
+			Investor may follow the BSE Social Media Handles for Investor education:=
+ =0D
+		=0D
+		=0D
+			 =0D
+		=0D
+		=0D
+			=0D
+				LinkedIn:          https://www.linkedin.com/company/bseindia=0D
+				Twitter:           https://twitter.com/BSEIndia=0D
+				YouTube:         https://www.youtube.com/user/BSEworld=0D
+				Facebook:        http://www.facebook.com/bseindia=0D
+				Instagram:       http://instagram.com/bseindia=0D
+=0D
+			=0D
+		=0D
+		=0D
+			=0D
+			Do's & Dont's=0D
+=0D
+			1. Deal only with registered intermediaries - check the registration cer=
+tificate of the intermediary you are dealing with. It allows recourse to re=
+gulatory action.=0D
+=0D
+			2. Beware of fixed/guaranteed returns schemes. Brokers or any of their r=
+epresentatives are not authorized to offer fixed/guaranteed returns on your=
+ investment or enter into any loan agreement to pay interest on the funds/s=
+ecurities offered by you.=0D
+=0D
+			3. Do not fall prey to emails and SMSs luring you to trade in stock/ sec=
+urities promising huge profits.=0D
+=0D
+			4. Ensure to fill all the required details in KYC document by yourself a=
+nd receive duly signed copy of your KYC documents from your broker. Check f=
+or all conditions that have been agreed and accepted by you.=0D
+=0D
+			5. Opt for electronic (e-mail) contract notes/financial statements only =
+if you are computer savvy and have an e-mail account of your own. Don't ign=
+ore any e-mails/SMSs received with regards to trades done by you. Verify th=
+e details of the same and report discrepancy, if any, to your broker in wri=
+ting immediately=0D
+=0D
+			6. Trade verification facility is also available on BSE website.=0D
+=0D
+			7. Check the frequency of accounts settlement opted for and verify your =
+monthly/quarterly settlement statements. Any discrepancies observed therein=
+ should be brought to the notice of your broker in writing immediately.=C2=
+=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0=C2=A0=0D
+			=0D
+		=0D
+		=0D
+			=C2=A0 =C2=A0=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=A0=C2=A0=
+=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=A0=C2=
+=A0=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=A0=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=A0=C2=A0=
+=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=A0=C2=
+=A0=C2=A0 =C2=A0=0D
+		=0D
+		=0D
+		=0D
+		=0D
+			For Awareness of Investors =E2=80=93=0D
+		=0D
+		=0D
+			=C2=A0=0D
+		=0D
+		=0D
+			=E0=A4=A8=E0=A4=BF=E0=A4=B5=E0=A5=87=E0=A4=B6=E0=A4=95=E0=A5=8B=E0=A4=82=
+ =E0=A4=95=E0=A5=80 =E0=A4=9C=E0=A4=BE=E0=A4=97=E0=A4=B0=E0=A5=82=E0=A4=95=
+=E0=A4=A4=E0=A4=BE =E0=A4=95=E0=A5=87 =E0=A4=B2=E0=A4=BF=E0=A4=8F =E2=80=93=
+=0D
+		=0D
+		=0D
+			=C2=A0=0D
+		=0D
+		=0D
+			You are requested to take note of the Exchange=E2=80=99s norms with resp=
+ect to claims against trading members who have been declared as defaulters.=
+ The said norms are available on Exchange website under Investor section. T=
+he link of the same is given below:=0D
+		=0D
+		=0D
+			=C2=A0=0D
+		=0D
+		=0D
+			=E0=A4=86=E0=A4=AA=E0=A4=B8=E0=A5=87 =E0=A4=85=E0=A4=A8=E0=A5=81=E0=A4=
+=B0=E0=A5=8B=E0=A4=A7 =E0=A4=B9=E0=A5=88 =E0=A4=95=E0=A4=BF =E0=A4=9F=E0=A5=
+=8D=E0=A4=B0=E0=A5=87=E0=A4=A1=E0=A4=BF=E0=A4=82=E0=A4=97 =E0=A4=AE=E0=A5=
+=87=E0=A4=82=E0=A4=AC=E0=A4=B0 =E0=A4=9C=E0=A4=BF=E0=A4=A8=E0=A5=8D=E0=A4=
+=B9=E0=A5=87=E0=A4=82 =E0=A4=A1=E0=A4=BF=E0=A4=AB=E0=A5=89=E0=A4=B2=E0=A5=
+=8D=E0=A4=9F=E0=A4=B0 =E0=A4=98=E0=A5=8B=E0=A4=B7=E0=A4=BF=E0=A4=A4 =E0=A4=
+=95=E0=A4=BF=E0=A4=AF=E0=A4=BE =E0=A4=97=E0=A4=AF=E0=A4=BE =E0=A4=B9=E0=A5=
+=88 =E0=A4=89=E0=A4=A8=E0=A4=95=E0=A5=87 =E0=A4=96=E0=A4=BF=E0=A4=B2=E0=A4=
+=BE=E0=A4=AB =E0=A4=A6=E0=A4=BE=E0=A4=B5=E0=A5=87 =E0=A4=95=E0=A5=87 =E0=A4=
+=B8=E0=A4=82=E0=A4=AC=E0=A4=82=E0=A4=A7 =E0=A4=AE=E0=A5=87=E0=A4=82 =E0=A4=
+=86=E0=A4=AA =E0=A4=8F=E0=A4=95=E0=A5=8D=E0=A4=B8=E0=A4=9A=E0=A5=87=E0=A4=
+=82=E0=A4=9C =E0=A4=95=E0=A5=87 =E0=A4=AE=E0=A4=BE=E0=A4=A8=E0=A4=A6=E0=A4=
+=82=E0=A4=A1=E0=A5=8B=E0=A4=82 =E0=A4=95=E0=A4=BE =E0=A4=A7=E0=A5=8D=E0=A4=
+=AF=E0=A4=BE=E0=A4=A8 =E0=A4=B0=E0=A4=96=E0=A5=87=E0=A4=82 |=E0=A4=89=E0=A4=
+=95=E0=A5=8D=E0=A4=A4 =E0=A4=AE=E0=A4=BE=E0=A4=A8=E0=A4=A6=E0=A4=82=E0=A4=
+=A1 =E0=A4=8F=E0=A4=95=E0=A5=8D=E0=A4=B8=E0=A4=9A=E0=A5=87=E0=A4=82=E0=A4=
+=9C =E0=A4=95=E0=A4=BF =E0=A4=B5=E0=A5=87=E0=A4=AC=E0=A4=B8=E0=A4=BE=E0=A4=
+=87=E0=A4=9F =E0=A4=AA=E0=A4=B0 =E0=A4=89=E0=A4=AA=E0=A4=B2=E0=A4=AC=E0=A5=
+=8D=E0=A4=A7 =E0=A4=B9=E0=A5=88=E0=A4=82 | =E0=A4=89=E0=A4=B8=E0=A5=80 =E0=
+=A4=95=E0=A4=BE =E0=A4=B2=E0=A4=BF=E0=A4=82=E0=A4=95 =E0=A4=A8=E0=A5=80=E0=
+=A4=9A=E0=A5=87 =E0=A4=A6=E0=A4=BF=E0=A4=AF=E0=A4=BE =E0=A4=97=E0=A4=AF=E0=
+=A4=BE =E0=A4=B9=E0=A5=88:=C2=A0=0D
+		=0D
+		=0D
+			=C2=A0=0D
+		=0D
+		=0D
+			Norms with respect to claims against Trading members who disabled / susp=
+ended /declared defaulter prior to September 4, 2022:=C2=A0=0D
+		=0D
+		=0D
+			=C2=A0=0D
+		=0D
+		=0D
+			4 =E0=A4=B8=E0=A4=BF=E0=A4=A4=E0=A4=82=E0=A4=AC=E0=A4=B0, 2022 =E0=A4=B8=
+=E0=A5=87 =E0=A4=AA=E0=A4=B9=E0=A4=B2=E0=A5=87 =E0=A4=85=E0=A4=95=E0=A5=8D=
+=E0=A4=B7=E0=A4=AE / =E0=A4=A8=E0=A4=BF=E0=A4=B2=E0=A4=82=E0=A4=AC=E0=A4=BF=
+=E0=A4=A4 / =E0=A4=A1=E0=A4=BF=E0=A4=AB=E0=A5=89=E0=A4=B2=E0=A5=8D=E0=A4=9F=
+=E0=A4=B0 =E0=A4=98=E0=A5=8B=E0=A4=B7=E0=A4=BF=E0=A4=A4 =E0=A4=95=E0=A4=BF=
+=E0=A4=AF=E0=A5=87 =E0=A4=97=E0=A4=8F =E0=A4=9F=E0=A5=8D=E0=A4=B0=E0=A5=87=
+=E0=A4=A1=E0=A4=BF=E0=A4=82=E0=A4=97 =E0=A4=AE=E0=A5=87=E0=A4=82=E0=A4=AC=
+=E0=A4=B0 =E0=A4=95=E0=A5=87 =E0=A4=96=E0=A4=BF=E0=A4=B2=E0=A4=BE=E0=A4=AB =
+=E0=A4=A6=E0=A4=BE=E0=A4=B5=E0=A5=8B=E0=A4=82 =E0=A4=95=E0=A5=87 =E0=A4=B8=
+=E0=A4=82=E0=A4=AC=E0=A4=82=E0=A4=A7 =E0=A4=AE=E0=A5=87=E0=A4=82 =E0=A4=AE=
+=E0=A4=BE=E0=A4=A8=E0=A4=A6=E0=A4=82=E0=A4=A1:=C2=A0=0D
+		=0D
+		=0D
+			=C2=A0=0D
+		=0D
+		=0D
+			https://www.bseindia.com/downloads1/Normseligibilityclaimsdefaultermembe=
+r.pdf=0D
+		=0D
+		=0D
+			=C2=A0=0D
+		=0D
+		=0D
+			Amended Norms with respect to claims against Trading members who disable=
+d / suspended /declared defaulter post  September 4, 2022: =0D
+		=0D
+		=0D
+			=C2=A0=0D
+		=0D
+		=0D
+			4 =E0=A4=B8=E0=A4=BF=E0=A4=A4=E0=A4=82=E0=A4=AC=E0=A4=B0, 2022 =E0=A4=95=
+=E0=A5=87 =E0=A4=AC=E0=A4=BE=E0=A4=A6 =E0=A4=85=E0=A4=95=E0=A5=8D=E0=A4=B7=
+=E0=A4=AE/=E0=A4=A8=E0=A4=BF=E0=A4=B2=E0=A4=82=E0=A4=AC=E0=A4=BF=E0=A4=A4/ =
+=E0=A4=A1=E0=A4=BF=E0=A4=AB=E0=A5=89=E0=A4=B2=E0=A5=8D=E0=A4=9F=E0=A4=B0 =
+=E0=A4=98=E0=A5=8B=E0=A4=B7=E0=A4=BF=E0=A4=A4 =E0=A4=95=E0=A4=BF=E0=A4=AF=
+=E0=A5=87 =E0=A4=97=E0=A4=8F =E0=A4=9F=E0=A5=8D=E0=A4=B0=E0=A5=87=E0=A4=A1=
+=E0=A4=BF=E0=A4=82=E0=A4=97 =E0=A4=AE=E0=A5=87=E0=A4=82=E0=A4=AC=E0=A4=B0 =
+=E0=A4=95=E0=A5=87 =E0=A4=96=E0=A4=BF=E0=A4=B2=E0=A4=BE=E0=A4=AB =E0=A4=A6=
+=E0=A4=BE=E0=A4=B5=E0=A5=8B=E0=A4=82 =E0=A4=95=E0=A5=87 =E0=A4=B8=E0=A4=82=
+=E0=A4=AC=E0=A4=82=E0=A4=A7 =E0=A4=AE=E0=A5=87=E0=A4=82 =E0=A4=B8=E0=A4=82=
+=E0=A4=B6=E0=A5=8B=E0=A4=A7=E0=A4=BF=E0=A4=A4 =E0=A4=AE=E0=A4=BE=E0=A4=A8=
+=E0=A4=A6=E0=A4=82=E0=A4=A1: =0D
+		=0D
+		=0D
+			=C2=A0=0D
+		=0D
+		=0D
+			https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx=
+?page=3D20220819-32=0D
+		=0D
+		=0D
+			=C2=A0=0D
+		=0D
+		=0D
+			The list of trading members who have been declared as defaulters is avai=
+lable at the following link:=0D
+		=0D
+		=0D
+			=C2=A0=0D
+		=0D
+		=0D
+			=E0=A4=9C=E0=A4=BF=E0=A4=A8 =E0=A4=9F=E0=A5=8D=E0=A4=B0=E0=A5=87=E0=A4=
+=A1=E0=A4=BF=E0=A4=82=E0=A4=97 =E0=A4=AE=E0=A5=87=E0=A4=82=E0=A4=AC=E0=A4=
+=B0 =E0=A4=95=E0=A5=8B =E0=A4=A1=E0=A4=BF=E0=A4=AB=E0=A5=89=E0=A4=B2=E0=A5=
+=8D=E0=A4=9F=E0=A4=B0 =E0=A4=98=E0=A5=8B=E0=A4=B7=E0=A4=BF=E0=A4=A4 =E0=A4=
+=95=E0=A4=BF=E0=A4=AF=E0=A4=BE =E0=A4=97=E0=A4=AF=E0=A4=BE =E0=A4=B9=E0=A5=
+=88, =E0=A4=89=E0=A4=A8=E0=A4=95=E0=A5=80 =E0=A4=B8=E0=A5=82=E0=A4=9A=E0=A5=
+=80 =E0=A4=A8=E0=A4=BF=E0=A4=AE=E0=A5=8D=E0=A4=A8 =E0=A4=B2=E0=A4=BF=E0=A4=
+=82=E0=A4=95 =E0=A4=AA=E0=A4=B0 =E0=A4=89=E0=A4=AA=E0=A4=B2=E0=A4=AC=E0=A5=
+=8D=E0=A4=A7 =E0=A4=B9=E0=A5=88 |=0D
+		=0D
+		=0D
+			=C2=A0=0D
+		=0D
+		=0D
+			https://www.bseindia.com/static/members/List_defaulters_Expelled_members=
+.aspx=0D
+		=0D
+		=0D
+			=C2=A0=0D
+		=0D
+		=0D
+			PS: In case of any doubt/query in Hindi translation please rely on Engli=
+sh version.=0D
+		=0D
+		=0D
+			=C2=A0=0D
+		=0D
+		=0D
+			=E0=A4=9F=E0=A5=80=E0=A4=AA: =E0=A4=85=E0=A4=97=E0=A4=B0 =E0=A4=86=E0=A4=
+=AA=E0=A4=95=E0=A5=8B =E0=A4=B9=E0=A4=BF=E0=A4=82=E0=A4=A6=E0=A5=80 =E0=A4=
+=85=E0=A4=A8=E0=A5=81=E0=A4=B5=E0=A4=BE=E0=A4=A6 =E0=A4=AE=E0=A5=87=E0=A4=
+=82 =E0=A4=95=E0=A5=8B=E0=A4=88 =E0=A4=B8=E0=A4=82=E0=A4=A6=E0=A5=87=E0=A4=
+=B9 =E0=A4=B9=E0=A5=88 =E0=A4=A4=E0=A5=8B =E0=A4=95=E0=A5=83=E0=A4=AA=E0=A4=
+=AF=E0=A4=BE =E0=A4=85=E0=A4=82=E0=A4=97=E0=A5=8D=E0=A4=B0=E0=A5=87=E0=A4=
+=9C=E0=A5=80 =E0=A4=B8=E0=A4=82=E0=A4=B8=E0=A5=8D=E0=A4=95=E0=A4=B0=E0=A4=
+=A3 =E0=A4=95=E0=A4=BE =E0=A4=B8=E0=A4=82=E0=A4=A6=E0=A4=B0=E0=A5=8D=E0=A4=
+=AD =E0=A4=B2=E0=A5=87=E0=A4=82=E0=A5=A4=0D
+		=0D
+		=0D
+			=C2=A0=0D
+		=0D
+		=0D
+			=0D
+			The data is being provided to the clients on an =E2=80=9Cas is=E2=80=9D =
+and =E2=80=9Cwhere-is=E2=80=9D basis, without any warranty. The Exchange sh=
+all not be =C2=A0liable for any delay or any other interruption which may o=
+ccur in providing the data due to any reason including network (Internet) r=
+easons or snags in the system, break down of the system or any other equipm=
+ent, server breakdown, maintenance shutdown, breakdown of communication ser=
+vices or inability of the Exchange to send the data. In no event shall the =
+Exchange be liable for any damages, including without limitation direct or =
+indirect, special, incidental, or consequential damages, losses or expenses=
+ arising in connection with the data provided by the Exchange through this =
+facility.=0D
+=0D
+			You are requested to note that in the event of trading member being decl=
+ared as defaulter, all transactions executed on the exchange trading platfo=
+rm within 90 calendar days prior to the effective date of disablement of th=
+e trading member or after the latest monthly/quarterly settlement date, if =
+any, in respect of the claimant whichever is later shall be considered elig=
+ible for compensation from IPF subject to Rules, Byelaws, Regulations, guid=
+elines etc. of the Exchange and SEBI circulars and subject to the norms lai=
+d down by the relevant Committee.=0D
+=0D
+			Now keep abreast with the happenings of the stock market on your Android=
+ Phone. BSEIndia's New Mobile App now provides many more features & also su=
+pports 9 Indian languages namely Hindi, Bengali, Gujarati, Kannada, Malayal=
+am, Marathi, Oriya, Tamil, & Telugu.=C2=A0=0D
+=0D
+			Link for Android google playstore=C2=A0=0D
+=0D
+			https://play.google.com/store/apps/details?id=3Dcom.cazaayan.bse.mobile&=
+hl=3Den=0D
+=0D
+			Link for Apple iPhone =C2=A0=0D
+=0D
+			https://itunes.apple.com/us/app/bseindia-on-mobile/id808101185?ls=3D1&mt=
+=3D8=0D
+=0D
+			Features=0D
+=0D
+			What's New ?=0D
+=0D
+			=E2=80=A2=C2=A0=C2=A0 =C2=A0Voice based Search=0D
+			=E2=80=A2=C2=A0=C2=A0 =C2=A0Improved Layout and Navigation=0D
+			=E2=80=A2=C2=A0=C2=A0 =C2=A0Customizable Home Page=0D
+			=E2=80=A2=C2=A0=C2=A0 =C2=A0Introduction of Tabs=0D
+			=E2=80=A2=C2=A0=C2=A0 =C2=A0Facility to Re-order Tabs=0D
+			=E2=80=A2=C2=A0=C2=A0 =C2=A0Creation of Portfolio=0D
+			=E2=80=A2=C2=A0=C2=A0 =C2=A0Additional Information in Get Quote like Res=
+ults, Corporate Actions etc.=0D
+			=E2=80=A2=C2=A0=C2=A0 =C2=A0Graph for Stock prices & Index Values with p=
+re-defined & selectable periods, with zoom in & zoom out facility=0D
+			=E2=80=A2=C2=A0=C2=A0 =C2=A0Index Overview and Index Contribution=0D
+			=E2=80=A2=C2=A0=C2=A0 =C2=A0BSE CMIE Indices=0D
+			=E2=80=A2=C2=A0=C2=A0 =C2=A0Sensex Heat map - All 30 securities at one g=
+o.=0D
+			=E2=80=A2=C2=A0=C2=A0 =C2=A0ETFs Data=0D
+			=E2=80=A2=C2=A0=C2=A0 =C2=A0Results Calendar, Board Meetings, Notices=0D
+			=E2=80=A2=C2=A0=C2=A0 =C2=A0IPOs/OFS/ New Listings=C2=A0 =C2=A0 =C2=A0 =
+=C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0=C2=A0=0D
+			=0D
+		=0D
+		=0D
+			=C2=A0 =C2=A0=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=A0=C2=A0=
+=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=A0=C2=
+=A0=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=A0=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=A0=C2=A0=
+=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=A0=C2=
+=A0=C2=A0 =C2=A0=0D
+		=0D
+		=0D
+			=C2=A0 Thanks, Regards =0D
+		=0D
+		=0D
+			=C2=A0BSE =C2=A0=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=A0=C2=
+=A0=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=A0=0D
+		=0D
+		=0D
+			=C2=A0 =C2=A0=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=A0=C2=A0=
+=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=A0=C2=
+=A0=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=A0=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=A0=0D
+		=0D
+		=0D
+			=0D
+			This is a system generated email, do not reply to this email id.=0D
+			=0D
+		=0D
+	=0D
+=0D
+=0D
+ =C2=A0
+=0D
+=
+
+--_----------=_17858631002611788263
+Content-Disposition: inline
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/html; charset="utf-8"
+
+<p></p><!doctype html>=0D
+<html lang=3D"en">=0D
+ <head>=0D
+  <meta charset=3D"UTF-8">=0D
+  <meta name=3D"Generator" content=3D"EditPlus=C2=AE">=0D
+  <meta name=3D"Author" content=3D"">=0D
+  <meta name=3D"Keywords" content=3D"">=0D
+  <meta name=3D"Description" content=3D""> =0D
+  <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D=
+1">=0D
+  <title>Document</title>=0D
+ </head>=0D
+ <body>=0D
+  <table align=3D"left">=0D
+	<tbody>=0D
+		<tr align=3D"left">=0D
+			<td align=3D"left">Dear Investor,</td>=0D
+		</tr>=0D
+		=0D
+		<tr>=0D
+			<td>=C2=A0</td>=0D
+		</tr>=0D
+		<tr align=3D"left">=0D
+			<td align=3D"left">With reference to BSE notices 20210922-64 dated Septe=
+mber 22, 2021 and 20211022-44 dated October 22, 2021, Stock Brokers are req=
+uired to upload segregation and monitoring of collateral at client level on=
+ daily basis.</td>=0D
+		</tr>=0D
+		<tr>=0D
+			<td>=C2=A0</td>=0D
+		</tr>=0D
+		<tr>=0D
+			<td>=0D
+			<p>Your Stockbroker UPSTOX SECURITIES PVT. LTD. has reported the details=
+ of Funds balance and Securities balance as on 25/07/2026 to Clearing Corpo=
+rations, is attached.</p>=0D
+			</td>=0D
+		</tr>=0D
+		<tr>=0D
+			<td>Please follow the procedure given below for opening the attachment:<=
+/td>=0D
+		</tr>=0D
+		<tr>=0D
+			<td>=C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A01. Click on the attachment provide=
+d with this email.<br />=0D
+			=C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A02. You will be prompted for your passw=
+ord.<br />=0D
+			=C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A03. The password is your PAN in upper c=
+ase</td>=0D
+		</tr>=0D
+		<tr>=0D
+			<td>=C2=A0</td>=0D
+		</tr>=0D
+		<tr>=0D
+			<td>=0D
+			<p>Please note that negative number in the file represents debit balance=
+/balance payable by you. <b>Also, the funds and securities balances provide=
+d are what is maintained with your broker and does not include balance in y=
+our personal bank account and demat account.</b></p>=0D
+			</td>=0D
+		</tr>=0D
+		<tr>=0D
+			<td>Yours faithfully,</td>=0D
+		</tr>=0D
+		<tr>=0D
+			<td>=C2=A0</td>=0D
+		</tr>=0D
+		=0D
+		<tr>=0D
+			<td><b>BSE Limited</b></td>=0D
+		</tr>=0D
+		<tr>=0D
+			<td>=C2=A0</td>=0D
+		</tr>=0D
+		<tr>=0D
+			<td>In case you find any discrepancy, we advise you to take up the matte=
+r immediately with your member. You may contact your stock broker at COMPLI=
+ANCE@RKSV.IN or 02261309999. =C2=A0=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=A0=C2=A0=
+=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=A0=C2=
+=A0=C2=A0 =C2=A0</td>=0D
+		</tr>=0D
+		<tr>=0D
+			<td> </td>=0D
+		</tr>=0D
+		<tr>=0D
+			<td>Investor may follow the BSE Social Media Handles for Investor educat=
+ion: </td>=0D
+		</tr>=0D
+		<tr>=0D
+			<td> </td>=0D
+		</tr>=0D
+		<tr>=0D
+			<td>=0D
+				LinkedIn:          https://www.linkedin.com/company/bseindia<br>=0D
+				Twitter:           https://twitter.com/BSEIndia<br>=0D
+				YouTube:         https://www.youtube.com/user/BSEworld<br>=0D
+				Facebook:        http://www.facebook.com/bseindia<br>=0D
+				Instagram:       http://instagram.com/bseindia<br>=0D
+=0D
+			</td>=0D
+		</tr>=0D
+		<tr>=0D
+			<td>=0D
+			<p><b>Do&#39;s & Dont&#39;s</b></p>=0D
+=0D
+			<p>1. Deal only with registered intermediaries - check the registration =
+certificate of the intermediary you are dealing with. It allows recourse to=
+ regulatory action.</p>=0D
+=0D
+			<p>2. Beware of fixed/guaranteed returns schemes. Brokers or any of thei=
+r representatives are not authorized to offer fixed/guaranteed returns on y=
+our investment or enter into any loan agreement to pay interest on the fund=
+s/securities offered by you.</p>=0D
+=0D
+			<p>3. Do not fall prey to emails and SMSs luring you to trade in stock/ =
+securities promising huge profits.</p>=0D
+=0D
+			<p>4. Ensure to fill all the required details in KYC document by yoursel=
+f and receive duly signed copy of your KYC documents from your broker. Chec=
+k for all conditions that have been agreed and accepted by you.</p>=0D
+=0D
+			<p>5. Opt for electronic (e-mail) contract notes/financial statements on=
+ly if you are computer savvy and have an e-mail account of your own. Don't =
+ignore any e-mails/SMSs received with regards to trades done by you. Verify=
+ the details of the same and report discrepancy, if any, to your broker in =
+writing immediately</p>=0D
+=0D
+			<p>6. Trade verification facility is also available on BSE website.</p>=
+=0D
+=0D
+			<p>7. Check the frequency of accounts settlement opted for and verify yo=
+ur monthly/quarterly settlement statements. Any discrepancies observed ther=
+ein should be brought to the notice of your broker in writing immediately.=
+=C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0=C2=A0</p>=0D
+			</td>=0D
+		</tr>=0D
+		<tr>=0D
+			<td>=C2=A0 =C2=A0=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=A0=C2=
+=A0=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=A0=
+=C2=A0=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=A0=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=A0=C2=
+=A0=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=A0=
+=C2=A0=C2=A0 =C2=A0</td>=0D
+		</tr>=0D
+		<tr>=0D
+		</tr>=0D
+		<tr>=0D
+			<td><strong><u>For Awareness of Investors =E2=80=93</u></strong></td>=0D
+		</tr>=0D
+		<tr>=0D
+			<td>=C2=A0</td>=0D
+		</tr>=0D
+		<tr>=0D
+			<td><u>=E0=A4=A8=E0=A4=BF=E0=A4=B5=E0=A5=87=E0=A4=B6=E0=A4=95=E0=A5=8B=
+=E0=A4=82 =E0=A4=95=E0=A5=80 =E0=A4=9C=E0=A4=BE=E0=A4=97=E0=A4=B0=E0=A5=82=
+=E0=A4=95=E0=A4=A4=E0=A4=BE =E0=A4=95=E0=A5=87 =E0=A4=B2=E0=A4=BF=E0=A4=8F =
+=E2=80=93</u></td>=0D
+		</tr>=0D
+		<tr>=0D
+			<td>=C2=A0</td>=0D
+		</tr>=0D
+		<tr>=0D
+			<td>You are requested to take note of the Exchange=E2=80=99s norms with =
+respect to claims against trading members who have been declared as default=
+ers. The said norms are available on Exchange website under Investor sectio=
+n. The link of the same is given below:</td>=0D
+		</tr>=0D
+		<tr>=0D
+			<td>=C2=A0</td>=0D
+		</tr>=0D
+		<tr>=0D
+			<td>=E0=A4=86=E0=A4=AA=E0=A4=B8=E0=A5=87 =E0=A4=85=E0=A4=A8=E0=A5=81=E0=
+=A4=B0=E0=A5=8B=E0=A4=A7 =E0=A4=B9=E0=A5=88 =E0=A4=95=E0=A4=BF =E0=A4=9F=E0=
+=A5=8D=E0=A4=B0=E0=A5=87=E0=A4=A1=E0=A4=BF=E0=A4=82=E0=A4=97 =E0=A4=AE=E0=
+=A5=87=E0=A4=82=E0=A4=AC=E0=A4=B0 =E0=A4=9C=E0=A4=BF=E0=A4=A8=E0=A5=8D=E0=
+=A4=B9=E0=A5=87=E0=A4=82 =E0=A4=A1=E0=A4=BF=E0=A4=AB=E0=A5=89=E0=A4=B2=E0=
+=A5=8D=E0=A4=9F=E0=A4=B0 =E0=A4=98=E0=A5=8B=E0=A4=B7=E0=A4=BF=E0=A4=A4 =E0=
+=A4=95=E0=A4=BF=E0=A4=AF=E0=A4=BE =E0=A4=97=E0=A4=AF=E0=A4=BE =E0=A4=B9=E0=
+=A5=88 =E0=A4=89=E0=A4=A8=E0=A4=95=E0=A5=87 =E0=A4=96=E0=A4=BF=E0=A4=B2=E0=
+=A4=BE=E0=A4=AB =E0=A4=A6=E0=A4=BE=E0=A4=B5=E0=A5=87 =E0=A4=95=E0=A5=87 =E0=
+=A4=B8=E0=A4=82=E0=A4=AC=E0=A4=82=E0=A4=A7 =E0=A4=AE=E0=A5=87=E0=A4=82 =E0=
+=A4=86=E0=A4=AA =E0=A4=8F=E0=A4=95=E0=A5=8D=E0=A4=B8=E0=A4=9A=E0=A5=87=E0=
+=A4=82=E0=A4=9C =E0=A4=95=E0=A5=87 =E0=A4=AE=E0=A4=BE=E0=A4=A8=E0=A4=A6=E0=
+=A4=82=E0=A4=A1=E0=A5=8B=E0=A4=82 =E0=A4=95=E0=A4=BE =E0=A4=A7=E0=A5=8D=E0=
+=A4=AF=E0=A4=BE=E0=A4=A8 =E0=A4=B0=E0=A4=96=E0=A5=87=E0=A4=82 |=E0=A4=89=E0=
+=A4=95=E0=A5=8D=E0=A4=A4 =E0=A4=AE=E0=A4=BE=E0=A4=A8=E0=A4=A6=E0=A4=82=E0=
+=A4=A1 =E0=A4=8F=E0=A4=95=E0=A5=8D=E0=A4=B8=E0=A4=9A=E0=A5=87=E0=A4=82=E0=
+=A4=9C =E0=A4=95=E0=A4=BF =E0=A4=B5=E0=A5=87=E0=A4=AC=E0=A4=B8=E0=A4=BE=E0=
+=A4=87=E0=A4=9F =E0=A4=AA=E0=A4=B0 =E0=A4=89=E0=A4=AA=E0=A4=B2=E0=A4=AC=E0=
+=A5=8D=E0=A4=A7 =E0=A4=B9=E0=A5=88=E0=A4=82 | =E0=A4=89=E0=A4=B8=E0=A5=80 =
+=E0=A4=95=E0=A4=BE =E0=A4=B2=E0=A4=BF=E0=A4=82=E0=A4=95 =E0=A4=A8=E0=A5=80=
+=E0=A4=9A=E0=A5=87 =E0=A4=A6=E0=A4=BF=E0=A4=AF=E0=A4=BE =E0=A4=97=E0=A4=AF=
+=E0=A4=BE =E0=A4=B9=E0=A5=88:=C2=A0</td>=0D
+		</tr>=0D
+		<tr>=0D
+			<td>=C2=A0</td>=0D
+		</tr>=0D
+		<tr>=0D
+			<td>Norms with respect to claims against Trading members who disabled / =
+suspended /declared defaulter prior to September 4, 2022:=C2=A0</td>=0D
+		</tr>=0D
+		<tr>=0D
+			<td>=C2=A0</td>=0D
+		</tr>=0D
+		<tr>=0D
+			<td>4 =E0=A4=B8=E0=A4=BF=E0=A4=A4=E0=A4=82=E0=A4=AC=E0=A4=B0, 2022 =E0=
+=A4=B8=E0=A5=87 =E0=A4=AA=E0=A4=B9=E0=A4=B2=E0=A5=87 =E0=A4=85=E0=A4=95=E0=
+=A5=8D=E0=A4=B7=E0=A4=AE / =E0=A4=A8=E0=A4=BF=E0=A4=B2=E0=A4=82=E0=A4=AC=E0=
+=A4=BF=E0=A4=A4 / =E0=A4=A1=E0=A4=BF=E0=A4=AB=E0=A5=89=E0=A4=B2=E0=A5=8D=E0=
+=A4=9F=E0=A4=B0 =E0=A4=98=E0=A5=8B=E0=A4=B7=E0=A4=BF=E0=A4=A4 =E0=A4=95=E0=
+=A4=BF=E0=A4=AF=E0=A5=87 =E0=A4=97=E0=A4=8F =E0=A4=9F=E0=A5=8D=E0=A4=B0=E0=
+=A5=87=E0=A4=A1=E0=A4=BF=E0=A4=82=E0=A4=97 =E0=A4=AE=E0=A5=87=E0=A4=82=E0=
+=A4=AC=E0=A4=B0 =E0=A4=95=E0=A5=87 =E0=A4=96=E0=A4=BF=E0=A4=B2=E0=A4=BE=E0=
+=A4=AB =E0=A4=A6=E0=A4=BE=E0=A4=B5=E0=A5=8B=E0=A4=82 =E0=A4=95=E0=A5=87 =E0=
+=A4=B8=E0=A4=82=E0=A4=AC=E0=A4=82=E0=A4=A7 =E0=A4=AE=E0=A5=87=E0=A4=82 =E0=
+=A4=AE=E0=A4=BE=E0=A4=A8=E0=A4=A6=E0=A4=82=E0=A4=A1:=C2=A0</td>=0D
+		</tr>=0D
+		<tr>=0D
+			<td>=C2=A0</td>=0D
+		</tr>=0D
+		<tr>=0D
+			<td>https://www.bseindia.com/downloads1/Normseligibilityclaimsdefaulterm=
+ember.pdf</td>=0D
+		</tr>=0D
+		<tr>=0D
+			<td>=C2=A0</td>=0D
+		</tr>=0D
+		<tr>=0D
+			<td>Amended Norms with respect to claims against Trading members who dis=
+abled / suspended /declared defaulter post  September 4, 2022: </td>=0D
+		</tr>=0D
+		<tr>=0D
+			<td>=C2=A0</td>=0D
+		</tr>=0D
+		<tr>=0D
+			<td>4 =E0=A4=B8=E0=A4=BF=E0=A4=A4=E0=A4=82=E0=A4=AC=E0=A4=B0, 2022 =E0=
+=A4=95=E0=A5=87 =E0=A4=AC=E0=A4=BE=E0=A4=A6 =E0=A4=85=E0=A4=95=E0=A5=8D=E0=
+=A4=B7=E0=A4=AE/=E0=A4=A8=E0=A4=BF=E0=A4=B2=E0=A4=82=E0=A4=AC=E0=A4=BF=E0=
+=A4=A4/ =E0=A4=A1=E0=A4=BF=E0=A4=AB=E0=A5=89=E0=A4=B2=E0=A5=8D=E0=A4=9F=E0=
+=A4=B0 =E0=A4=98=E0=A5=8B=E0=A4=B7=E0=A4=BF=E0=A4=A4 =E0=A4=95=E0=A4=BF=E0=
+=A4=AF=E0=A5=87 =E0=A4=97=E0=A4=8F =E0=A4=9F=E0=A5=8D=E0=A4=B0=E0=A5=87=E0=
+=A4=A1=E0=A4=BF=E0=A4=82=E0=A4=97 =E0=A4=AE=E0=A5=87=E0=A4=82=E0=A4=AC=E0=
+=A4=B0 =E0=A4=95=E0=A5=87 =E0=A4=96=E0=A4=BF=E0=A4=B2=E0=A4=BE=E0=A4=AB =E0=
+=A4=A6=E0=A4=BE=E0=A4=B5=E0=A5=8B=E0=A4=82 =E0=A4=95=E0=A5=87 =E0=A4=B8=E0=
+=A4=82=E0=A4=AC=E0=A4=82=E0=A4=A7 =E0=A4=AE=E0=A5=87=E0=A4=82 =E0=A4=B8=E0=
+=A4=82=E0=A4=B6=E0=A5=8B=E0=A4=A7=E0=A4=BF=E0=A4=A4 =E0=A4=AE=E0=A4=BE=E0=
+=A4=A8=E0=A4=A6=E0=A4=82=E0=A4=A1: </td>=0D
+		</tr>=0D
+		<tr>=0D
+			<td>=C2=A0</td>=0D
+		</tr>=0D
+		<tr>=0D
+			<td>https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.=
+aspx?page=3D20220819-32</td>=0D
+		</tr>=0D
+		<tr>=0D
+			<td>=C2=A0</td>=0D
+		</tr>=0D
+		<tr>=0D
+			<td>The list of trading members who have been declared as defaulters is =
+available at the following link:</td>=0D
+		</tr>=0D
+		<tr>=0D
+			<td>=C2=A0</td>=0D
+		</tr>=0D
+		<tr>=0D
+			<td>=E0=A4=9C=E0=A4=BF=E0=A4=A8 =E0=A4=9F=E0=A5=8D=E0=A4=B0=E0=A5=87=E0=
+=A4=A1=E0=A4=BF=E0=A4=82=E0=A4=97 =E0=A4=AE=E0=A5=87=E0=A4=82=E0=A4=AC=E0=
+=A4=B0 =E0=A4=95=E0=A5=8B =E0=A4=A1=E0=A4=BF=E0=A4=AB=E0=A5=89=E0=A4=B2=E0=
+=A5=8D=E0=A4=9F=E0=A4=B0 =E0=A4=98=E0=A5=8B=E0=A4=B7=E0=A4=BF=E0=A4=A4 =E0=
+=A4=95=E0=A4=BF=E0=A4=AF=E0=A4=BE =E0=A4=97=E0=A4=AF=E0=A4=BE =E0=A4=B9=E0=
+=A5=88, =E0=A4=89=E0=A4=A8=E0=A4=95=E0=A5=80 =E0=A4=B8=E0=A5=82=E0=A4=9A=E0=
+=A5=80 =E0=A4=A8=E0=A4=BF=E0=A4=AE=E0=A5=8D=E0=A4=A8 =E0=A4=B2=E0=A4=BF=E0=
+=A4=82=E0=A4=95 =E0=A4=AA=E0=A4=B0 =E0=A4=89=E0=A4=AA=E0=A4=B2=E0=A4=AC=E0=
+=A5=8D=E0=A4=A7 =E0=A4=B9=E0=A5=88 |</td>=0D
+		</tr>=0D
+		<tr>=0D
+			<td>=C2=A0</td>=0D
+		</tr>=0D
+		<tr>=0D
+			<td>https://www.bseindia.com/static/members/List_defaulters_Expelled_mem=
+bers.aspx</td>=0D
+		</tr>=0D
+		<tr>=0D
+			<td>=C2=A0</td>=0D
+		</tr>=0D
+		<tr>=0D
+			<td>PS: In case of any doubt/query in Hindi translation please rely on E=
+nglish version.</td>=0D
+		</tr>=0D
+		<tr>=0D
+			<td>=C2=A0</td>=0D
+		</tr>=0D
+		<tr>=0D
+			<td>=E0=A4=9F=E0=A5=80=E0=A4=AA: =E0=A4=85=E0=A4=97=E0=A4=B0 =E0=A4=86=
+=E0=A4=AA=E0=A4=95=E0=A5=8B =E0=A4=B9=E0=A4=BF=E0=A4=82=E0=A4=A6=E0=A5=80 =
+=E0=A4=85=E0=A4=A8=E0=A5=81=E0=A4=B5=E0=A4=BE=E0=A4=A6 =E0=A4=AE=E0=A5=87=
+=E0=A4=82 =E0=A4=95=E0=A5=8B=E0=A4=88 =E0=A4=B8=E0=A4=82=E0=A4=A6=E0=A5=87=
+=E0=A4=B9 =E0=A4=B9=E0=A5=88 =E0=A4=A4=E0=A5=8B =E0=A4=95=E0=A5=83=E0=A4=AA=
+=E0=A4=AF=E0=A4=BE =E0=A4=85=E0=A4=82=E0=A4=97=E0=A5=8D=E0=A4=B0=E0=A5=87=
+=E0=A4=9C=E0=A5=80 =E0=A4=B8=E0=A4=82=E0=A4=B8=E0=A5=8D=E0=A4=95=E0=A4=B0=
+=E0=A4=A3 =E0=A4=95=E0=A4=BE =E0=A4=B8=E0=A4=82=E0=A4=A6=E0=A4=B0=E0=A5=8D=
+=E0=A4=AD =E0=A4=B2=E0=A5=87=E0=A4=82=E0=A5=A4</td>=0D
+		</tr>=0D
+		<tr>=0D
+			<td>=C2=A0</td>=0D
+		</tr>=0D
+		<tr>=0D
+			<td>=0D
+			<p>The data is being provided to the clients on an =E2=80=9Cas is=E2=80=
+=9D and =E2=80=9Cwhere-is=E2=80=9D basis, without any warranty. The Exchang=
+e shall not be =C2=A0liable for any delay or any other interruption which m=
+ay occur in providing the data due to any reason including network (Interne=
+t) reasons or snags in the system, break down of the system or any other eq=
+uipment, server breakdown, maintenance shutdown, breakdown of communication=
+ services or inability of the Exchange to send the data. In no event shall =
+the Exchange be liable for any damages, including without limitation direct=
+ or indirect, special, incidental, or consequential damages, losses or expe=
+nses arising in connection with the data provided by the Exchange through t=
+his facility.</p>=0D
+=0D
+			<p>You are requested to note that in the event of trading member being d=
+eclared as defaulter, all transactions executed on the exchange trading pla=
+tform within 90 calendar days prior to the effective date of disablement of=
+ the trading member or after the latest monthly/quarterly settlement date, =
+if any, in respect of the claimant whichever is later shall be considered e=
+ligible for compensation from IPF subject to Rules, Byelaws, Regulations, g=
+uidelines etc. of the Exchange and SEBI circulars and subject to the norms =
+laid down by the relevant Committee.</p>=0D
+=0D
+			<p>Now keep abreast with the happenings of the stock market on your Andr=
+oid Phone. BSEIndia&#39;s New Mobile App now provides many more features & =
+also supports 9 Indian languages namely Hindi, Bengali, Gujarati, Kannada, =
+Malayalam, Marathi, Oriya, Tamil, & Telugu.=C2=A0</p>=0D
+=0D
+			<p><strong>Link for Android google playstore=C2=A0</strong></p>=0D
+=0D
+			<p>https://play.google.com/store/apps/details?id=3Dcom.cazaayan.bse.mobi=
+le&hl=3Den</p>=0D
+=0D
+			<p><strong>Link for Apple iPhone</strong>=C2=A0</p>=0D
+=0D
+			<p>https://itunes.apple.com/us/app/bseindia-on-mobile/id808101185?ls=3D1=
+&mt=3D8</p>=0D
+=0D
+			<p><span style=3D"font-size: 14px;"><strong>Features</strong></span></p>=
+=0D
+=0D
+			<p><strong>What&#39;s New ?</strong></p>=0D
+=0D
+			<p>=E2=80=A2=C2=A0=C2=A0 =C2=A0Voice based Search<br />=0D
+			=E2=80=A2=C2=A0=C2=A0 =C2=A0Improved Layout and Navigation<br />=0D
+			=E2=80=A2=C2=A0=C2=A0 =C2=A0Customizable Home Page<br />=0D
+			=E2=80=A2=C2=A0=C2=A0 =C2=A0Introduction of Tabs<br />=0D
+			=E2=80=A2=C2=A0=C2=A0 =C2=A0Facility to Re-order Tabs<br />=0D
+			=E2=80=A2=C2=A0=C2=A0 =C2=A0Creation of Portfolio<br />=0D
+			=E2=80=A2=C2=A0=C2=A0 =C2=A0Additional Information in Get Quote like Res=
+ults, Corporate Actions etc.<br />=0D
+			=E2=80=A2=C2=A0=C2=A0 =C2=A0Graph for Stock prices & Index Values with p=
+re-defined & selectable periods, with zoom in & zoom out facility<br />=0D
+			=E2=80=A2=C2=A0=C2=A0 =C2=A0Index Overview and Index Contribution<br />=
+=0D
+			=E2=80=A2=C2=A0=C2=A0 =C2=A0BSE CMIE Indices<br />=0D
+			=E2=80=A2=C2=A0=C2=A0 =C2=A0Sensex Heat map - All 30 securities at one g=
+o.<br />=0D
+			=E2=80=A2=C2=A0=C2=A0 =C2=A0ETFs Data<br />=0D
+			=E2=80=A2=C2=A0=C2=A0 =C2=A0Results Calendar, Board Meetings, Notices<br=
+ />=0D
+			=E2=80=A2=C2=A0=C2=A0 =C2=A0IPOs/OFS/ New Listings=C2=A0 =C2=A0 =C2=A0 =
+=C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0=C2=A0</p>=0D
+			</td>=0D
+		</tr>=0D
+		<tr>=0D
+			<td>=C2=A0 =C2=A0=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=A0=C2=
+=A0=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=A0=
+=C2=A0=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=A0=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=A0=C2=
+=A0=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=A0=
+=C2=A0=C2=A0 =C2=A0</td>=0D
+		</tr>=0D
+		<tr>=0D
+			<td>=C2=A0<p>Thanks, Regards </p></td>=0D
+		</tr>=0D
+		<tr>=0D
+			<td>=C2=A0BSE =C2=A0=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=A0=
+=C2=A0=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=
+=A0</td>=0D
+		</tr>=0D
+		<tr>=0D
+			<td>=C2=A0 =C2=A0=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=A0=C2=
+=A0=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=A0=
+=C2=A0=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=A0=C2=A0 =C2=A0=C2=A0=C2=A0 =C2=A0</td>=
+=0D
+		</tr>=0D
+		<tr>=0D
+			<td>=0D
+			<p><strong>This is a system generated email, do not reply to this email =
+id.</strong></p>=0D
+			</td>=0D
+		</tr>=0D
+	</tbody>=0D
+</table>=0D
+=0D
+ <p>&nbsp;<br></p>
+<img src=3D'https://delivery.bseindia.in/XVRLHNKFZK?id=3D14654=3DKR5UAlINAg=
+cCTRIUGBQQRkUYQkUVQRQRQhkTQkYZRERGQkQSQxkUEhYREhQYFBBGRQgeFlQMUVQQTVsDDUwWV=
+1JbVHIEVFVbWh9RW1VIAVFdDVVdB1YMA1EBC1NeDVMYDhYQQhADGx1SVF5dTlFCH0taEQBcD1BY=
+AxdaDElhMjYqKip5JWN/DV9VTkIL' alt=3D'' /></body>=0D
+</html>=
+=
+
+--_----------=_17858631002611788263--
+
+
+--_----------=_17858631002611788262
+Content-Disposition: attachment; filename="2PCJGZ.pdf"
+Content-Transfer-Encoding: base64
+Content-Type: application/pdf; name="2PCJGZ.pdf"
+
+JVBERi0xLjQKJeLjz9MKMSAwIG9iago8PC9Qcm9kdWNlcii4pyLjlgPQFKUGy6WxIV2WzfXTjEr6
+gqfJHMDq5TxNKS9DcmVhdGlvbkRhdGUolcl1q9BmiE3nQtmirCdGk8bthYJZ+/EpL01vZERhdGUo
+lcl1q9BmiE3nQtmirCdGk8bthYJZ+/EpPj4KZW5kb2JqCjIgMCBvYmoKPDwvVHlwZS9Gb250L1N1
+YnR5cGUvVHlwZTEvQmFzZUZvbnQvSGVsdmV0aWNhL0VuY29kaW5nL1dpbkFuc2lFbmNvZGluZz4+
+CmVuZG9iagozIDAgb2JqCjw8L1R5cGUvRm9udC9TdWJ0eXBlL1R5cGUxL0Jhc2VGb250L0hlbHZl
+dGljYS1Cb2xkL0VuY29kaW5nL1dpbkFuc2lFbmNvZGluZz4+CmVuZG9iago0IDAgb2JqCjw8L0xl
+bmd0aCAxNTQzL0ZpbHRlci9GbGF0ZURlY29kZT4+c3RyZWFtCkeVhitYv8TTnUYOFd0DB9DpFL+f
+j38UqZRfKewN142CBFYJiIxELbd7OJrnInBPfpx3SPC+pct/F0cDslN7pKO8/nob/7WrS7A4r6Jl
+K9A16Uv3OdREKpLQOXpcnlVFBfuV53EgtSkmSoEWXjYeS8cMxJIm+KllB3K6xY42jF3Q89iJgSM4
+xr2GGKM1o9ps+ZuGtXhEJz74SgKmb7SucagF3ulLsywPT0YTFOOy/8TG+cddq4QqUFEApdiTgiTX
+TizDjLMiTmdI9jXfD8IsL5Kwf61Xu6D9V5BGwvhKK3RzXIgFH7B4TziXVB1RADVuaAC1xnxd5UYL
+xv7A6fK8imAUG/EL0aTehaRw1bbBTCVBSdBCrKm1qRVEZ7lc8scbfgEuuCgas7vtqx67HJLc530n
+fIoKFwnhYYmJRbYbRCwmn7kJlOwPYCeAjyZGEXmM4BT2pV9Rj7eDN/XbZd8pCzUudAfTwlnyFxpN
+kL4UhN1xeXBVgfY/XS7zVRYsr6IITzmNrl/pX3GmrEIuZQlWqa70r72Ep/owIER8JFgjaCClWBKx
+QrR45CG93UenB240+HVKPl344UuDSNs6RlQdgrEp9CUXbEbqmAOnREepyCfOP/lUc84PlEtpkOK2
+Kn2n2mc1gH537Q/yA9XweoGQ2e7nSd0Vwtz9gq5aJrhD0pkZkA60eDIgrjMituBbPOVk5quf7jiS
+RIRbW7Uxhv8nyTxxWC5azCflHSIjXXoAfLTDxT6GO/MdU1+3tyHh1/+YXfTBI9Kq6032FP75cttC
+Nw0xKE05UNILNpy0Fyju1PIN7BkKLMXxgwd+Q9jOKP+0KA8apbkgJJb5p6ms4TJ93UEm4X/FVXxH
+uj0bGwtnTQVT0ookAanhl/Hg0w9jLyGxWk2toEIEHC0q8Pp5HO9ocOm/eHhKEyP2I6n741xi4DhV
+8x2EIo3/OdjxR1oHhFbS5AMNyI1IWhl3CD6huS3N9HN4ZhAjHClzwns9ijp8oyEk0TFUqIIpx/9A
+Wt3DMCjvKX0fOoQhqdGfko6BhcJl62e2lAsIHajhMOYtUZfOJUXKe6W6PQ+gMHKl1oPcd8MAf8Ni
+yjjSPBsnPl8wVHKFK/M9zXRn6WmZlRQn20KHnB9zonhf25sA9Gn/Dw2F6DiHJ3eiSKwljAJAnxKQ
+TFE3BYv3LcpyxwDk1xATLGnWezwhW5bWMWZuyY6l0z0InM+1Q+2cVizEeWIjQyjiU3m//gKk04SF
+E4yivJgNb8Fgsw5fdyOAGWsOkqg5c043YdgSmFnn4MJBXkRYb3CY6z2GFCxHFClxVtL4Kmemc82A
+g8e566qoMxlRzhb/+ng+1jsBiI2ZH19mV/A8Ij0eZvpK9oRjR/Jhi1ECIM7Mc/2uMSB+UlgqRkWa
+5cuyZS5vnJ184GM1Htp7qDkZh8twTSvVj8+m1NcBH0AxDOyjk21WYWdr1FeZhMSzUFRpfNBPweKb
+pXpfz98MUPRS/zDYBqAe4TKOu7DA7J2ByCYvJhLg2pvCn4GfnMJB5Zb+oAlPHmqwCCVQqPOyPiPA
+cQZxz6l+iN56SGZWrCjkPr2yyj3YdGnqthqyucnD6cxVYRUfrL3j0Rwzm5tmyYpcThDeG0ZAmfim
+nNNd6POu1a5xgi8t8eVsqOsgoPtDxCsaaKX82rAOWQP61FHl9w+3t9usA+kR7o6EPZSOwpdEmDx2
+NsuRWyl7QS29axL+R9hs2dk5dASkJGwheBVUtjAOI+nmGPRd69rTey31Ll7No+HIKG7DWV4EH8fx
+4jNXypZEjlumKRaoH1SXasU1jWWmpVQ8sBarKkX9pEJy5GpMXawWlNbL+msTYXhi4CZjYZZQRMry
+R7CKtsjxvMhYkGW5+u35vszusr2EuBCunCNFW61EFaoyEWfj3CRIojn35RE07I47GKOtI8Awg8F3
+j7ty07jQqW5VaK+V9Ht3TZ+eMvGChjSXSmkJn96K0xXT9Tw3p6ENIMfB8lQexrUNi0pbNKxfivry
+hXsgq/EzhE8/KvE2A90N2O6vdh5maCAaqC0gy6xrhhgpAvA2lv0/mrAKZW5kc3RyZWFtCmVuZG9i
+ago1IDAgb2JqCjw8L1R5cGUvUGFnZXMvQ291bnQgMy9LaWRzWzYgMCBSIDcgMCBSIDggMCBSXS9J
+VFhUKKbuEvxIKT4+CmVuZG9iago2IDAgb2JqCjw8L1R5cGUvUGFnZS9NZWRpYUJveFswIDAgNTk1
+IDg0Ml0vUmVzb3VyY2VzPDwvUHJvY1NldFsvUERGL1RleHQvSW1hZ2VCL0ltYWdlQy9JbWFnZUld
+L0ZvbnQ8PC9GMSAyIDAgUi9GMiAzIDAgUj4+Pj4vQ29udGVudHMgNCAwIFIvUGFyZW50IDUgMCBS
+Pj4KZW5kb2JqCjkgMCBvYmoKPDwvTGVuZ3RoIDEzODEvRmlsdGVyL0ZsYXRlRGVjb2RlPj5zdHJl
+YW0KhG+mSN9ZM/QCAj8d6EgY2bn+OTuTut7mjlEIXQBqB1x6acsiOo9yEFIkjEFGeE+YBrm3zCnm
+5b7csFpDN+tRZ0rwkllDjDe0Lepoo1SGapA/8RdLmW57i71lB0QN2SElopQdcmq/Il1OF1IqpRac
+ulyPspXPOBcbpI02bdvLA/LiuLlQajMb9xjpmlinfxVNc63tcp3knN24opkP/jSbfZBrVucrIjJp
+PcF8tlk71RT3/clOVmAj55AOGGtTUJfdNn0XSYDjIaJkPZ14RXA8BmaB+GwHZ6NyfCVVg7GuZ6PW
+vPpT5A7S8m3BQ0x5H8L/0jCcKa1zcYw+dWRBu6Lwu3Wayjfarp5aQyttTpWogMhZD5ssOBQgzAsH
+4wxF7MsJhfGNFG0PqFO6/ywdUy94AhAGiXzydV0VGKGst3cyltqv3a0fzUYp33ma5o8VUUTi74+r
+SMZ1pnAkSSpWPUA5ZvMnR2mWuJWYoft84a0rkObrZoFCeb7EmajZZ4rgfAScD+aty8JJ9cDhDEVr
+Po2jTePUCKBxAJkf4lDQLBcqOUzLLY7ajDP5swTWBM5Y63uD7MHZq7iyJww1Axm1BjCDKreIrKEZ
+FbLaeG2Oi3PkZq9g6Y2AdcOZy6Ek93ih/KsMlZsV7x+vDUZ04f1cwABruHLn0iCuUgbTdl9HU+jd
+h2nXIDXh3NsXcqdxQDBDCRSTmq77Xw9mv7psPs53F+z0keeBcHmuUNYFwFo1sVktkBuZvTTZ+xK/
+l7XnQr5KOuMagD3maJCc36VzB47LWIlJxchs6DlMx/l9866KCupPortOqDkBQU6MN8F9gDNwOziK
+nyDJboOFejOIx026nRPBNOXFZdbOhVTa18LyesLU19c8yqhd625g8vokFrrbnW0SJgZ4bRpLzH0h
+OfZ69sqb4JTY4r4rQbn3Te1rbgrwwgk/0SNbO2zIPGWy7jKlLLLjJwv0IhYX9p8QfopG0bo2jg7z
+1Y/0KhHiIa9e7iWaq89N6E37E71ZOSH/Fqn0MxoTVJSuyLgMzDYNzpCPJFnEQcz5LpwB7JUOepA4
+MtSq3sZAwxJeEy/xuSkt20xvAc4rvHDidnAAzcsYuaFY98J+D8ooibrf+N9gVXhUQarRlNcE+2t8
+W4K0RdrBbpYzDyD2Gbf5mdT9J7T3sxPRM7ZmdSxBkL2COCkCybPR4irXBfXaaELl7t7W3WRqxFZ7
+edjdgsNzfTQU+2aiBF2aspgW6fDQoOCvUHvj2Jatt4l6LqUIqjffcM9ZRA+mv8T2yjvqMKOtVOaq
+jpVEeWgnM3UHI8FOIfpCiynX7PJpNAuWe6Z5in3t6tHU+QQE0UcBHzfrpHoFiXRH9hZFpuItgZVr
+fiQ/P7TZewfwCaaOjWTqJsC8Fgr8pccdRyVpmwNQoIQ/S2/hbOhHa0M54+HSHIaKnHkaKSvlJ27g
+vTlo2NhNXtKA9aiN/x6FqpP16xB3jds5UAIj5nxhbQSzOJ7TMkJCZSg4RphkbiyN7EXVUecNqvf0
+mDvm/nR5Flt9k6QtoZyJFVeEGxK6xgdhms3KATkISTLiRjuQbhSk4JlSW4MO244mtD8wHzMlZ91C
++ya5/1+fkaU+AzLb9fy1s+nxC8IKVdY+wtdaieJKyhJiLgU5Pa9YzgS+yw00Gx2YZcZa2dM2jiIO
+Osigx+JreFb4YdHAzNYEWwnU9rIY53+vAchqly8r8OuEcMBXk07cIAnnLtHUle/zTG2GQXh8VmQW
+K00K7lTZvjSE9VOOQBQn/UhYReilV80OophfOh7xJYKctSFnvLDJO14qTOs51lDIpKKGU/5EDmUt
+TW0Ha1LWsEhEVtbiGMx90wplbmRzdHJlYW0KZW5kb2JqCjcgMCBvYmoKPDwvVHlwZS9QYWdlL01l
+ZGlhQm94WzAgMCA1OTUgODQyXS9SZXNvdXJjZXM8PC9Qcm9jU2V0Wy9QREYvVGV4dC9JbWFnZUIv
+SW1hZ2VDL0ltYWdlSV0vRm9udDw8L0YxIDIgMCBSL0YyIDMgMCBSPj4+Pi9Db250ZW50cyA5IDAg
+Ui9QYXJlbnQgNSAwIFI+PgplbmRvYmoKMTAgMCBvYmoKPDwvTGVuZ3RoIDQ5NS9GaWx0ZXIvRmxh
+dGVEZWNvZGU+PnN0cmVhbQpp65sTY4Z1KHjywz4VnEDwOVAQgoFByd3SeIyL3AZNknsW2Im3Ck9/
+JhOD4CX4R4HuBIns4zdrwsFqsj18FpmVDAdjqLK+TlrJLGD0soAQzoX3Rd9syrCqt39UJ6TiCgnv
+r7limwXbJsxVL+XvRwlTm7U9bdmwQshXSwgx9n4b2Lg/jc+oTep1eZUvIkA5s+6YTV5ipK1Q6WaT
+2oa+CyK/cXCQYTAxQ3Aq4rV6PwBM9L8kPkulAhfTPbTSrPIU0L5o9Z/O7xYL90UndXXKQrlKdMFZ
+pw47q/EHWRZiATHc3owiP1UWRqEJZ3BlMMV0kIcmqGE3S3A4PUUBklz5uGup8nTAXyOc+3/6Fue8
+mu5okUamXxadpIvAeKw40w6qwM7yr7tXEEKmuZm/Yr2n7z7T9EMzabdbqHD7lf3wiOwqR3aTrlGi
+1mXzhjQtpRcPINr87MAleCAPfkWnqyWuOu4p2CLIRRtDpLghR6Eb6t0aXlGfbJ4YpVxmJhZ7O8bV
+xlj9zLrGwO9nJua9vf87aaDUJ9U66fGYbhTxP/uYQDOLeAlSo6svVGxspg11n6IAldM9YLImzuew
+19WvS+ELfVOd/2Vifa55KIDEZFV91sdfpoqBPGhbGAuAbeQ9Gww91ehU0+hmJUOYJops/cuMG/QK
+ZW5kc3RyZWFtCmVuZG9iago4IDAgb2JqCjw8L1R5cGUvUGFnZS9NZWRpYUJveFswIDAgNTk1IDg0
+Ml0vUmVzb3VyY2VzPDwvUHJvY1NldFsvUERGL1RleHQvSW1hZ2VCL0ltYWdlQy9JbWFnZUldL0Zv
+bnQ8PC9GMSAyIDAgUj4+Pj4vQ29udGVudHMgMTAgMCBSL1BhcmVudCA1IDAgUj4+CmVuZG9iagox
+MSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgNSAwIFI+PgplbmRvYmoKMTIgMCBvYmoKPDwv
+RmlsdGVyL1N0YW5kYXJkL08gKAOeHyQQ6iJi8uRA7FYEU0HghnWDJADmaLr55LfKwmrPKS9VICgD
+ynYHGdL8Pte6T/VG2td6AAAAAAAAAAAAAAAAAAAAACkvUCAtMzM5Mi9SIDMvViAyL0xlbmd0aCAx
+Mjg+PgplbmRvYmoKeHJlZgowIDEzCjAwMDAwMDAwMDAgNjU1MzUgZiAKMDAwMDAwMDAxNSAwMDAw
+MCBuIAowMDAwMDAwMTQ4IDAwMDAwIG4gCjAwMDAwMDAyMzYgMDAwMDAgbiAKMDAwMDAwMDMyOSAw
+MDAwMCBuIAowMDAwMDAxOTQwIDAwMDAwIG4gCjAwMDAwMDIwMTUgMDAwMDAgbiAKMDAwMDAwMzYy
+NSAwMDAwMCBuIAowMDAwMDA0MzQ5IDAwMDAwIG4gCjAwMDAwMDIxNzYgMDAwMDAgbiAKMDAwMDAw
+Mzc4NiAwMDAwMCBuIAowMDAwMDA0NTAyIDAwMDAwIG4gCjAwMDAwMDQ1NDggMDAwMDAgbiAKdHJh
+aWxlcgo8PC9TaXplIDEzL1Jvb3QgMTEgMCBSL0luZm8gMSAwIFIvRW5jcnlwdCAxMiAwIFIvSUQg
+WzxkZDFkMTNlYjQ3MmViMGExNjhhYzc2ZmUzYWJiOTllYz48MjNmMzc5YmVjYmQ2ZTA5MDA5NmZh
+YmE3YTRmMzg0NjI+XT4+CnN0YXJ0eHJlZgo0Njg2CiUlRU9GCg==
+
+--_----------=_17858631002611788262--
+

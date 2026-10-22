@@ -1,0 +1,25 @@
+MIME-Version: 1.0
+Date: Sun, 16 Aug 2026 15:16:16 +0530
+Message-ID: <CAOb0nJzdgBcZrjGNDLJWhth1p5jCcYeomWqj+vdJwyuNfBzDaw@mail.gmail.com>
+Subject: URGENT: Verify Your Account
+From: Sameer Thakur <sameerthakur3490@gmail.com>
+To: "stv242738@gmail.com" <stv242738@gmail.com>
+Content-Type: multipart/alternative; boundary="000000000000d332ed065926ec2e"
+
+--000000000000d332ed065926ec2e
+Content-Type: text/plain; charset="UTF-8"
+
+Your account will be suspended within 24 hours.
+
+Verify your account immediately.
+
+Enter your username and password here:
+
+http://paytm-security-example.com/login
+
+--000000000000d332ed065926ec2e
+Content-Type: text/html; charset="UTF-8"
+
+<div dir="ltr">Your account will be suspended within 24 hours.<br><br>Verify your account immediately.<br><br>Enter your username and password here:<br><br><a href="http://paytm-security-example.com/login">http://paytm-security-example.com/login</a></div>
+
+--000000000000d332ed065926ec2e--

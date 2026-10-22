@@ -1,0 +1,41 @@
+{
+    "timestamp": "2026-08-16T15:24:44",
+    "email": {
+        "sender": "BSE ALERTS <info@bseindia.in>",
+        "receiver": "SAMEERTHAKUR3490@GMAIL.COM",
+        "subject": "Funds / Securities Balance",
+        "message_id": "19fb0f24e21a0ccc"
+    },
+    "decision": {
+        "risk_score": 53,
+        "risk_level": "HIGH",
+        "decision": "LIKELY PHISHING",
+        "confidence": "HIGH",
+        "recommended_action": "QUARANTINE",
+        "component_scores": {
+            "sender": 0,
+            "url": 15,
+            "content": 70,
+            "attachment": 0
+        },
+        "critical_indicators": 3,
+        "reasons": [
+            "Suspicious URL: URL does not use HTTPS",
+            "Suspicious URL: URL does not use HTTPS",
+            "Urgent language detected",
+            "Credential request detected",
+            "Financial request detected"
+        ]
+    },
+    "actions": [
+        "Email copied to quarantine: quarantine\\tmph5unr1ds.eml",
+        "Gmail message moved to PHISHING QUARANTINE",
+        "Security notification created"
+    ],
+    "gmail_action": {
+        "quarantine": true,
+        "label": "PHISHING QUARANTINE",
+        "inbox_removed": true,
+        "error": ""
+    }
+}

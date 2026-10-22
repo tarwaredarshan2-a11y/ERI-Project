@@ -1,0 +1,16 @@
+From: support@example-mail.com
+To: user@example.com
+Subject: Account Verification Required
+
+Hello,
+
+We noticed unusual activity on your account.
+
+Please verify your account within 48 hours by visiting:
+
+http://example-mail.com/verify
+
+If you do not verify your account, some account features may be temporarily restricted.
+
+Regards,
+Support Team

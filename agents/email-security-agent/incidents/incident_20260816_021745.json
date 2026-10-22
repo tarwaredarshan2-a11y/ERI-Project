@@ -1,0 +1,30 @@
+{
+    "timestamp": "2026-08-16T02:17:45",
+    "email": {
+        "sender": "support@example-mail.com",
+        "receiver": "user@example.com",
+        "subject": "Account Verification Required"
+    },
+    "decision": {
+        "risk_score": 28,
+        "risk_level": "MEDIUM",
+        "decision": "SUSPICIOUS",
+        "confidence": "MEDIUM",
+        "recommended_action": "WARN USER",
+        "component_scores": {
+            "sender": 0,
+            "url": 30,
+            "content": 15,
+            "attachment": 0
+        },
+        "critical_indicators": 2,
+        "reasons": [
+            "Suspicious URL: URL does not use HTTPS",
+            "Suspicious URL: Suspicious keywords detected: verify",
+            "Account verification request detected"
+        ]
+    },
+    "actions": [
+        "Security notification created"
+    ]
+}

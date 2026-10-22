@@ -1,0 +1,24 @@
+{
+    "timestamp": "2026-08-16T14:10:10",
+    "email": {
+        "sender": "Naukri Campus Jobs <recommendationnc@naukri.com>",
+        "receiver": "stv242738@gmail.com",
+        "subject": "Confused Between CAT, MAT, and XAT? Here's How to Choose for 2026"
+    },
+    "decision": {
+        "risk_score": 0,
+        "risk_level": "LOW",
+        "decision": "LIKELY SAFE",
+        "confidence": "LOW",
+        "recommended_action": "ALLOW",
+        "component_scores": {
+            "sender": 0,
+            "url": 0,
+            "content": 0,
+            "attachment": 0
+        },
+        "critical_indicators": 0,
+        "reasons": []
+    },
+    "actions": []
+}

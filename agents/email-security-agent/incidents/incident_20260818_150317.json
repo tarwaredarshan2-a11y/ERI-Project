@@ -1,0 +1,42 @@
+{
+    "timestamp": "2026-08-18T15:03:16",
+    "email": {
+        "sender": "Sameer Thakur <stv242738@gmail.com>",
+        "receiver": "Sameer Thakur <sameerthakur3490@gmail.com>",
+        "subject": "URGENT: Account Will Be Suspended",
+        "message_id": "1a014376eb2e4ba4"
+    },
+    "decision": {
+        "risk_score": 62,
+        "risk_level": "HIGH",
+        "decision": "LIKELY PHISHING",
+        "confidence": "HIGH",
+        "recommended_action": "QUARANTINE",
+        "component_scores": {
+            "sender": 0,
+            "url": 30,
+            "content": 85,
+            "attachment": 0
+        },
+        "critical_indicators": 4,
+        "reasons": [
+            "Suspicious URL: URL does not use HTTPS",
+            "Suspicious URL: Suspicious keywords detected: login",
+            "Urgent language detected",
+            "Credential request detected",
+            "Threat or account suspension language detected",
+            "Account verification request detected"
+        ]
+    },
+    "actions": [
+        "Email copied to quarantine: quarantine\\tmphzrbipjh.eml",
+        "Gmail message moved to PHISHING QUARANTINE",
+        "Security notification created"
+    ],
+    "gmail_action": {
+        "quarantine": true,
+        "label": "PHISHING QUARANTINE",
+        "inbox_removed": true,
+        "error": ""
+    }
+}

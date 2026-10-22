@@ -1,0 +1,37 @@
+{
+    "timestamp": "2026-08-16T16:07:28",
+    "email": {
+        "sender": "Google <no-reply@accounts.google.com>",
+        "receiver": "sameerthakur3490@gmail.com",
+        "subject": "Security alert for stv242738@gmail.com",
+        "message_id": "1a009d251f8eb930"
+    },
+    "decision": {
+        "risk_score": 14,
+        "risk_level": "LOW",
+        "decision": "LIKELY SAFE",
+        "confidence": "HIGH",
+        "recommended_action": "ALLOW",
+        "component_scores": {
+            "sender": 25,
+            "url": 35,
+            "content": 0,
+            "attachment": 0
+        },
+        "critical_indicators": 0,
+        "reasons": [
+            "Suspicious sender: Suspicious domain keywords: account",
+            "Suspicious URL: Suspicious keywords detected: account",
+            "Suspicious URL: Suspicious keywords detected: account",
+            "Suspicious URL: Suspicious keywords detected: account",
+            "Suspicious URL: URL contains @ symbol"
+        ]
+    },
+    "actions": [],
+    "gmail_action": {
+        "quarantine": false,
+        "label": "",
+        "inbox_removed": false,
+        "error": ""
+    }
+}

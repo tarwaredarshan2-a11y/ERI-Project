@@ -1,0 +1,41 @@
+{
+    "timestamp": "2026-08-16T15:24:52",
+    "email": {
+        "sender": "ChatGPT <noreply@email.openai.com>",
+        "receiver": "sameerthakur3490@gmail.com",
+        "subject": "Introducing ChatGPT Work",
+        "message_id": "19f8e04c78c776c8"
+    },
+    "decision": {
+        "risk_score": 23,
+        "risk_level": "LOW",
+        "decision": "LIKELY SAFE",
+        "confidence": "HIGH",
+        "recommended_action": "ALLOW",
+        "component_scores": {
+            "sender": 0,
+            "url": 30,
+            "content": 0,
+            "attachment": 0
+        },
+        "critical_indicators": 2,
+        "reasons": [
+            "Suspicious URL: Suspicious keywords detected: login",
+            "Suspicious URL: URL does not use HTTPS",
+            "Suspicious URL: Domain contains multiple hyphens",
+            "Suspicious URL: URL does not use HTTPS",
+            "Suspicious URL: Domain contains multiple hyphens",
+            "Suspicious URL: Suspicious keywords detected: login",
+            "Suspicious URL: Suspicious keywords detected: login",
+            "Suspicious URL: Domain contains multiple hyphens",
+            "Suspicious URL: Suspicious keywords detected: login"
+        ]
+    },
+    "actions": [],
+    "gmail_action": {
+        "quarantine": false,
+        "label": "",
+        "inbox_removed": false,
+        "error": ""
+    }
+}

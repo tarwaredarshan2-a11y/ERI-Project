@@ -1,0 +1,26 @@
+{
+    "timestamp": "2026-08-16T14:08:53",
+    "email": {
+        "sender": "\"Share.Market\" <no-reply@updates.share.market>",
+        "receiver": "stv242738@gmail.com",
+        "subject": "How Can a 60%+ Market Share Business Go to \u20b90?"
+    },
+    "decision": {
+        "risk_score": 5,
+        "risk_level": "LOW",
+        "decision": "LIKELY SAFE",
+        "confidence": "LOW",
+        "recommended_action": "ALLOW",
+        "component_scores": {
+            "sender": 25,
+            "url": 0,
+            "content": 0,
+            "attachment": 0
+        },
+        "critical_indicators": 0,
+        "reasons": [
+            "Suspicious sender: Suspicious domain keywords: update"
+        ]
+    },
+    "actions": []
+}

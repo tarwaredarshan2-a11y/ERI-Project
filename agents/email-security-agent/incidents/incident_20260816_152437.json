@@ -1,0 +1,31 @@
+{
+    "timestamp": "2026-08-16T15:24:37",
+    "email": {
+        "sender": "The Google Workspace Team <workspace-noreply@google.com>",
+        "receiver": "sameerthakur3490@gmail.com",
+        "subject": "You now have exclusive access to AI features",
+        "message_id": "19fd636139cd2fcd"
+    },
+    "decision": {
+        "risk_score": 0,
+        "risk_level": "LOW",
+        "decision": "LIKELY SAFE",
+        "confidence": "LOW",
+        "recommended_action": "ALLOW",
+        "component_scores": {
+            "sender": 0,
+            "url": 0,
+            "content": 0,
+            "attachment": 0
+        },
+        "critical_indicators": 0,
+        "reasons": []
+    },
+    "actions": [],
+    "gmail_action": {
+        "quarantine": false,
+        "label": "",
+        "inbox_removed": false,
+        "error": ""
+    }
+}

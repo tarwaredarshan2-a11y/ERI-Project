@@ -1,0 +1,8 @@
+{
+    "timestamp": "2026-08-17T16:09:52",
+    "message": "Security alert: The analyzed email has been identified as suspicious.",
+    "decision": "SUSPICIOUS",
+    "risk_score": 31,
+    "recommended_action": "WARN USER",
+    "gmail_quarantine": false
+}

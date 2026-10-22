@@ -1,0 +1,34 @@
+{
+    "timestamp": "2026-08-16T15:24:50",
+    "email": {
+        "sender": "Google Gemini <google-gemini-noreply@google.com>",
+        "receiver": "sameerthakur3490@gmail.com",
+        "subject": "Sameer, it\u2019s been a while. Check out what\u2019s new with Gemini",
+        "message_id": "19f9c5cbf50747d2"
+    },
+    "decision": {
+        "risk_score": 19,
+        "risk_level": "LOW",
+        "decision": "LIKELY SAFE",
+        "confidence": "LOW",
+        "recommended_action": "ALLOW",
+        "component_scores": {
+            "sender": 0,
+            "url": 15,
+            "content": 30,
+            "attachment": 0
+        },
+        "critical_indicators": 1,
+        "reasons": [
+            "Suspicious URL: Suspicious keywords detected: account",
+            "Credential request detected"
+        ]
+    },
+    "actions": [],
+    "gmail_action": {
+        "quarantine": false,
+        "label": "",
+        "inbox_removed": false,
+        "error": ""
+    }
+}

@@ -1,0 +1,37 @@
+{
+    "timestamp": "2026-08-16T02:13:59",
+    "email": {
+        "sender": "Paytm Security <security@paytm-security-example.com>",
+        "receiver": "user@example.com",
+        "subject": "URGENT! Verify Your Account"
+    },
+    "decision": {
+        "risk_score": 74,
+        "risk_level": "HIGH",
+        "decision": "LIKELY PHISHING",
+        "confidence": "HIGH",
+        "recommended_action": "QUARANTINE",
+        "component_scores": {
+            "sender": 40,
+            "url": 45,
+            "content": 85,
+            "attachment": 0
+        },
+        "critical_indicators": 4,
+        "reasons": [
+            "Suspicious sender: Suspicious domain keywords: security",
+            "Suspicious sender: Domain contains multiple hyphens",
+            "Suspicious URL: URL does not use HTTPS",
+            "Suspicious URL: Suspicious keywords detected: login, security",
+            "Suspicious URL: Domain contains multiple hyphens",
+            "Urgent language detected",
+            "Credential request detected",
+            "Threat or account suspension language detected",
+            "Account verification request detected"
+        ]
+    },
+    "actions": [
+        "Email copied to quarantine: quarantine\\tmpwyctyjhy.eml",
+        "Security notification created"
+    ]
+}

@@ -1,0 +1,40 @@
+{
+    "timestamp": "2026-08-16T15:24:36",
+    "email": {
+        "sender": "nse_alerts <nse_alerts@nse.co.in>",
+        "receiver": "sameerthakur3490@gmail.com",
+        "subject": "Funds/Securities Balance",
+        "message_id": "19fddd307e306136"
+    },
+    "decision": {
+        "risk_score": 33,
+        "risk_level": "MEDIUM",
+        "decision": "SUSPICIOUS",
+        "confidence": "HIGH",
+        "recommended_action": "WARN USER",
+        "component_scores": {
+            "sender": 0,
+            "url": 15,
+            "content": 70,
+            "attachment": 0
+        },
+        "critical_indicators": 1,
+        "reasons": [
+            "Suspicious URL: Suspicious keywords detected: login",
+            "Suspicious URL: Suspicious keywords detected: login",
+            "Suspicious URL: Suspicious keywords detected: payment",
+            "Urgent language detected",
+            "Credential request detected",
+            "Financial request detected"
+        ]
+    },
+    "actions": [
+        "Security notification created"
+    ],
+    "gmail_action": {
+        "quarantine": false,
+        "label": "",
+        "inbox_removed": false,
+        "error": ""
+    }
+}

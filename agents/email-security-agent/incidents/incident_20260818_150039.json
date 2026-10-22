@@ -1,0 +1,37 @@
+{
+    "timestamp": "2026-08-18T15:00:39",
+    "email": {
+        "sender": "Sameer Thakur <stv242738@gmail.com>",
+        "receiver": "Sameer Thakur <sameerthakur3490@gmail.com>",
+        "subject": "Security Verification Needed",
+        "message_id": "1a00a796e2dcdfd9"
+    },
+    "decision": {
+        "risk_score": 33,
+        "risk_level": "MEDIUM",
+        "decision": "SUSPICIOUS",
+        "confidence": "MEDIUM",
+        "recommended_action": "WARN USER",
+        "component_scores": {
+            "sender": 0,
+            "url": 30,
+            "content": 30,
+            "attachment": 0
+        },
+        "critical_indicators": 2,
+        "reasons": [
+            "Suspicious URL: URL does not use HTTPS",
+            "Suspicious URL: Suspicious keywords detected: security",
+            "Credential request detected"
+        ]
+    },
+    "actions": [
+        "Security notification created"
+    ],
+    "gmail_action": {
+        "quarantine": false,
+        "label": "",
+        "inbox_removed": false,
+        "error": ""
+    }
+}

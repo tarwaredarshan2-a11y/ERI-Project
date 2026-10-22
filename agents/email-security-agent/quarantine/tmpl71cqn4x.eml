@@ -1,0 +1,331 @@
+Delivered-To: sameerthakur3490@gmail.com
+Received: by 2002:a2e:b80f:0:b0:3a1:1b39:4391 with SMTP id u15csp1174841ljo;
+        Sun, 16 Aug 2026 04:43:49 -0700 (PDT)
+X-Received: by 2002:a05:6214:3d98:b0:8ee:fd0c:5d96 with SMTP id 6a1803df08f44-90a91cf1261mr214333836d6.7.1786880628844;
+        Sun, 16 Aug 2026 04:43:48 -0700 (PDT)
+ARC-Seal: i=2; a=rsa-sha256; t=1786880628; cv=pass;
+        d=google.com; s=arc-20260327;
+        b=sLRQGEclB0Dw61KrYPJsEJwqvUEkuHBW00LAzFIa0VypneDG9imwDFhzkAjQNok9d4
+         TnVf7BBQ1Ld+2178fXZbXy9u3i5MzMptax+gc1cRbLfRtk0FhNw7q0jd7bxy85sNVabq
+         VYjeIBnRLwRjidxvMMkrHwct1f5icIzAMAXnsSJZwQE3/v/gFf8BQcqe4OsaAuRMa1SE
+         22+0UK0pdKZdfHfm6eiRMafsvTGM7T823rruv7g6EeeVeWrIIlXnPk9x7ycZBqMT8C7H
+         +TNgfP6+XW7rAG78xnipoSzHOx4UFZlsqqquopEdMAnlHkMfjvTZXZcD8YvfhIqdneJ3
+         z5Ig==
+ARC-Message-Signature: i=2; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20260327;
+        h=to:subject:message-id:date:from:mime-version:dkim-signature;
+        bh=uM9bBr9nGQb4x5YnYJJkmA5T0zn2vWepMUBTXfJac54=;
+        fh=cjw499pIL/QhwqYAacfKnQtriHxwzP/TW52MMRCTHyc=;
+        b=q52C+oryqAjPU35H4OryuWh6sU3pwSoWEANZT3oz0tVF4MCDwc8bwqTQ0Yg/ztdSXK
+         FG616ULix+R277zh7TgMrJ5sDLmo4D8l75nA1xGVwrv8ToUmOwtrnLyYgwZN/Do0PEZA
+         X08WEjxPN022iaxgayyeAJlwUnYn6b+nd2NXcHgzn7NNDMiTdP3W9BHq18wwZZYz4spZ
+         Rh0w2tB1AibGWLtYiEequGTQ0NZfIkguDMBVsHbbaNJSAsG9iBIzFlkjDlths6c/da2u
+         AIUf3Druxb7GQUPwJVuqOrRvlOPtw9cwLH0z8/moOPwJS5GP1vDnVRRGUB6/fWxWMWJw
+         tBxA==;
+        dara=google.com
+ARC-Authentication-Results: i=2; mx.google.com;
+       dkim=pass header.i=@gmail.com header.s=20251104 header.b=A2o7oafM;
+       arc=pass (i=1);
+       spf=pass (google.com: domain of stv242738@gmail.com designates 209.85.220.41 as permitted sender) smtp.mailfrom=stv242738@gmail.com;
+       dmarc=pass (p=NONE sp=QUARANTINE dis=NONE) header.from=gmail.com;
+       dara=pass header.i=@gmail.com
+Return-Path: <stv242738@gmail.com>
+Received: from mail-sor-f41.google.com (mail-sor-f41.google.com. [209.85.220.41])
+        by mx.google.com with SMTPS id 6a1803df08f44-90a934f8f44sor55147246d6.6.2026.08.16.04.43.48
+        for <sameerthakur3490@gmail.com>
+        (Google Transport Security);
+        Sun, 16 Aug 2026 04:43:48 -0700 (PDT)
+Received-SPF: pass (google.com: domain of stv242738@gmail.com designates 209.85.220.41 as permitted sender) client-ip=209.85.220.41;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@gmail.com header.s=20251104 header.b=A2o7oafM;
+       arc=pass (i=1);
+       spf=pass (google.com: domain of stv242738@gmail.com designates 209.85.220.41 as permitted sender) smtp.mailfrom=stv242738@gmail.com;
+       dmarc=pass (p=NONE sp=QUARANTINE dis=NONE) header.from=gmail.com;
+       dara=pass header.i=@gmail.com
+ARC-Seal: i=1; a=rsa-sha256; t=1786880628; cv=none;
+        d=google.com; s=arc-20260327;
+        b=mXFUhrPOU55J7C5VEH1eK1eYV9gtln+9HQCWKLSFPhb/Fa7LQSq1s+/9NvXFDg7r3k
+         /sFNJnwrrB/sRx0rKkxIC+owg3eihaAtQ1ZoqiHIbm24OBlQ2OPGMGxYtma8imKOLy9r
+         WUZp4LufsHKYtfSXXJZhNfaj6dEnH0V/KEYkkROymloaJOw1LUGzpE+2MO1gCbwIVCc3
+         jztoSjiFVWnVTjvZSncp+6SfC1GZbR7zK8od/dkAA1pkYY02OFRcV2y7FYbY2HF7kPvg
+         AJ54fPQosmnu3U/r+ipOXDJ/c7h3h8NOtO4r3Tl23GqaCwlo8nyGz6s0si9m00atpjWe
+         GZ+Q==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20260327;
+        h=to:subject:message-id:date:from:mime-version:dkim-signature;
+        bh=uM9bBr9nGQb4x5YnYJJkmA5T0zn2vWepMUBTXfJac54=;
+        fh=cjw499pIL/QhwqYAacfKnQtriHxwzP/TW52MMRCTHyc=;
+        b=cx2yertxDiJ+liEWrFmm7c8WW/O8KPQr8/99SADrxhwChN2a8N3doeRT/kUiToRoq2
+         TCJCVs9Fv0cSIIXbsTgpjaWIRuKDG4rTz/j4ACVMfsWYThPc6sC3ANiRHcWjXcQAGg0j
+         a/4MufhdcxrH+W/SUfxGm0Jb43+IpmYjJSzNQU7BhleMtvFmrPrcyYeBHsmkg7iyZswj
+         uPgKyMlSMR7LqZZYk0F+FwMbd8N5S0kEsQAxj2aA5PdetDjb3mHsQh0BeH9IF4/aANnS
+         Im+eMUQ1aTuzFyDgyH64zXOKYMPfrrQNU9p5X/HBtU0ceGhoXCQcxcNeZ5u4bwGXbCQA
+         u03w==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com; arc=none
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=gmail.com; s=20251104; t=1786880628; x=1787485428; dara=google.com;
+        h=content-type:to:subject:message-id:date:from:mime-version:from:to
+         :cc:subject:date:message-id:reply-to:content-type;
+        bh=uM9bBr9nGQb4x5YnYJJkmA5T0zn2vWepMUBTXfJac54=;
+        b=A2o7oafMan9V/eVcv7EvwSaFHh0eTDmDaGPk5sB3ykoxwvl1J9X52ordPeKDj/Q36L
+         YrKt/JhJ6l96siEuB36i898l4oajYH/9nLFl7tadltfAjn+7t79Svc+RUxLYBlEJeP+Z
+         lE3uARJ8EHYm+Tgu8TyHpSs6y9msy4jvwh+h1q8cpvYllZbixGkrhCYOTgV+ZEa32ENl
+         wpO+NKkAz3JX70zRnU53ot+JS1FDf4o0kZZRZaHzH0fEwJzOdfL/SxqDiK7OLJFV3Q+d
+         /GoET958XKgPWyPyKaym1ihErgqK7QDWRKK1vj/wLw4EcJ61LkwljTrvY6n7w0GzoQ0c
+         qcsw==
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=1e100.net; s=20251104; t=1786880628; x=1787485428;
+        h=content-type:to:subject:message-id:date:from:mime-version:x-gm-gg
+         :x-gm-message-state:from:to:cc:subject:date:message-id:reply-to
+         :content-type;
+        bh=uM9bBr9nGQb4x5YnYJJkmA5T0zn2vWepMUBTXfJac54=;
+        b=rqHrgLFjlw2bLqo+833E9JRSpx9P5e7BKdxKBYiBS+Uzw+EFHGgcA385mgiuxtfEeD
+         e4rlY/AP+6RbcSMac1ghVB44PATkpZ4GzbDjkSTPFgLxSpM6wuYwjhyO6iUNpE7Z5Tv2
+         Ss1qeokuvEOKP689CPXSIgEwqvWTPcuV6duqCJawl2F5ZZRPzFjf7amb5bpcqrsfkltE
+         aM1ayQTWFK7lM4H9yWs00Quwetk7gvc9506AzuF0wBorVdCwGJYr2WZRCCmZAqVOS0yt
+         e+feiBskmCdzGl1GaiRxPwbett3aZTVzrdA9TzNgrprMooZJ3VMSSGQIxL//QqEgNWRQ
+         U17A==
+X-Gm-Message-State: AOJu0Ywn87P742vAMktooJDz0H/PUygOQ78PgjGplixpKtpIS3snYFz5
+	H1DGyVb7ApGF4ImZG9pBEYK4pgy4XO56qAI433Es5v73cPODfjJ5PzYBa9nFkWjFqBmRc4TtFZ/
+	andaQBDKiJTYHH7SqHrO3pjiNsW983b1fhRj1meQ=
+X-Gm-Gg: AR+sD1172TIB6ZV2HW8XoHKVRVyjytMS34t1k1Xz8kwwoBAyheOIDsM2hq9wkugrAD0
+	8WlUYjB1FujQC6SxI9rDhLfE9Ch4/PH5S3itzZTpbLICC0p1jJjtO6lYrFL3I/+F99Na8JDGOL9
+	GHpZrQjLlbUZjJJqJmnuu5GBjZl/OlHzFJ7VMAZ/qCXa31es349nkVEpKeZebuLKCt5YnGIXvpU
+	3OKrmY0mGtKxv4+Aqah1dy6KkgYzHT4ghMw0MHUNSXI1EV5a38Z8IrE02KPXCQmn90RDqplJqQh
+	wftQO6y5o92WXhUXZD7l8QTOzSSFd7XwpUJaudyHu1CbxqbdXjB/fg4U
+X-Received: by 2002:ad4:5ce7:0:b0:8ee:b2ab:d1ab with SMTP id
+ 6a1803df08f44-90a91d18745mr185250916d6.9.1786880628312; Sun, 16 Aug 2026
+ 04:43:48 -0700 (PDT)
+MIME-Version: 1.0
+From: Sameer Thakur <stv242738@gmail.com>
+Date: Sun, 16 Aug 2026 17:13:37 +0530
+X-Gm-Features: AcwNN1XoSPVvYF0oqNFX6zPkP8foDgPs5eCE_f39afj8-rfgL-ke7vkmqtSjmSQ
+Message-ID: <CAMDec8XrURTALfg4akeofhyUAX-XxOM=9im=bxf+8-iq2RJOVA@mail.gmail.com>
+Subject: URGENT SECURITY ALERT - Verify Your Account
+To: Sameer Thakur <sameerthakur3490@gmail.com>
+Content-Type: multipart/alternative; boundary="0000000000001b4d830659289163"
+
+--0000000000001b4d830659289163
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+Sameer Thakur <stv242738@gmail.com> (16 minutes ago)
+
+Sameer Thakur <stv242738@gmail.com>
+4:56=E2=80=AFPM (16 minutes ago)
+to Sameer
+Dear Customer,
+
+Your account will be suspended within 24 hours.
+
+Please verify your account immediately.
+
+Please enter your username and password to continue.
+
+http://paytm-security-example.com/login
+
+Regards,
+Security Team
+Dear Customer,
+
+Your account will be suspended within 24 hours.
+
+Please verify your account immediately.
+
+Please enter your username and password to continue.
+
+http://paytm-security-example.com/login
+
+Regards,
+Security Team
+
+--0000000000001b4d830659289163
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+<div dir=3D"ltr"><div class=3D"gmail-gE gmail-iv gmail-gt" style=3D"font-si=
+ze:0.875rem;padding:20px 0px 0px;font-family:&quot;Google Sans&quot;,Roboto=
+,RobotoDraft,Helvetica,Arial,sans-serif"><br class=3D"gmail-Apple-interchan=
+ge-newline"><table cellpadding=3D"0" class=3D"gmail-cf gmail-gJ" style=3D"b=
+order-collapse:collapse;margin-top:0px;width:auto;font-size:0.875rem;displa=
+y:block"><tbody style=3D"display:block"><tr class=3D"gmail-acZ" style=3D"he=
+ight:auto;display:flex"><td class=3D"gmail-gF gmail-gK" style=3D"white-spac=
+e:nowrap;padding:0px;vertical-align:top;width:986.361px;line-height:20px;di=
+splay:block;max-height:20px"><table cellpadding=3D"0" class=3D"gmail-cf gma=
+il-ix" style=3D"border-collapse:collapse;table-layout:fixed;width:986.361px=
+"><tbody><tr><td class=3D"gmail-c2" style=3D"display:flex"><h3 class=3D"gma=
+il-iw gmail-gFxsud" style=3D"overflow:hidden;font-size:0.75rem;font-weight:=
+inherit;margin:inherit;text-overflow:ellipsis;color:rgb(95,99,104);line-hei=
+ght:20px"><span class=3D"gmail-qu gmail-yKyxu" role=3D"gridcell" tabindex=
+=3D"-1" aria-haspopup=3D"dialog" style=3D"font-variant-ligatures:no-context=
+ual;font-feature-settings:&quot;liga&quot; 0"><span name=3D"Sameer Thakur" =
+class=3D"gmail-gD" style=3D"color:rgb(31,31,31);font-size:0.875rem;font-wei=
+ght:700;display:inline;vertical-align:top;line-height:20px"><span style=3D"=
+vertical-align:top">Sameer Thakur</span></span>=C2=A0<span class=3D"gmail-c=
+fXrwd"></span><span class=3D"gmail-go" style=3D"vertical-align:top;color:rg=
+b(94,94,94)"><span aria-hidden=3D"true">&lt;</span><a href=3D"mailto:stv242=
+738@gmail.com">stv242738@gmail.com</a><span aria-hidden=3D"true">&gt;</span=
+></span></span></h3><h3 class=3D"gmail-iw gmail-rapwed" style=3D"overflow:h=
+idden;font-size:0.75rem;font-weight:inherit;margin:inherit;text-overflow:el=
+lipsis;color:rgb(95,99,104);line-height:20px"></h3></td></tr></tbody></tabl=
+e><span style=3D"background-color:transparent;color:rgb(94,94,94);font-size=
+:0.75rem;text-align:right;white-space:normal">=C2=A0(16 minutes ago)</span>=
+</td><td class=3D"gmail-gH gmail-VYc0jb" style=3D"text-align:right;white-sp=
+ace:nowrap;vertical-align:top;max-height:20px;display:flex"><div class=3D"g=
+mail-gK" style=3D"padding:0px;display:flex"><div class=3D"gmail-jvIjkd" id=
+=3D"gmail-avWBGd-8" style=3D"line-height:0;height:20px;margin-left:10px;pad=
+ding:10px;text-align:center;width:20px"><div tabindex=3D"0" role=3D"checkbo=
+x" aria-checked=3D"false" aria-label=3D"Not starred" class=3D"gmail-zd gmai=
+l-SKW8Ab" id=3D"gmail-avWBGd-9" style=3D"display:inline-block;height:20px;o=
+utline:0px"><span class=3D"gmail-T-KT" id=3D"gmail-avWBGd-10" style=3D"disp=
+lay:inline-flex;height:20px;width:20px;padding:0px;margin:0px;border-width:=
+medium;border-style:none;border-color:currentcolor;outline:none"></span></d=
+iv></div></div></td><td class=3D"gmail-gH" style=3D"text-align:right;white-=
+space:nowrap;vertical-align:top;display:flex"></td><td class=3D"gmail-gH gm=
+ail-acX gmail-bAm gmail-VN9Psd" rowspan=3D"2" style=3D"text-align:right;whi=
+te-space:nowrap;vertical-align:top;display:inline-flex;max-height:20px"><di=
+v class=3D"gmail-X92YGb" id=3D"gmail-avWBGd-11"><button class=3D"gmail-pYTk=
+kf-JX-I gmail-pYTkkf-JX-I-ql-ay5-ays gmail-R1Zuwf" id=3D"elptr_0" aria-labe=
+l=3D"Add reaction" style=3D"background-image:initial;background-position:in=
+itial;background-size:initial;background-repeat:initial;background-origin:i=
+nitial;background-clip:initial;border-width:medium;border-style:none;border=
+-color:currentcolor;display:inline-flex;line-height:inherit;outline:none;co=
+lor:rgb(68,71,70)"></button></div><button class=3D"gmail-pYTkkf-JX-I gmail-=
+pYTkkf-JX-I-ql-ay5-ays gmail-DILLkc" id=3D"elptr_1" aria-label=3D"Reply" st=
+yle=3D"background-image:initial;background-position:initial;background-size=
+:initial;background-repeat:initial;background-origin:initial;background-cli=
+p:initial;border-width:medium;border-style:none;border-color:currentcolor;d=
+isplay:inline-flex;line-height:inherit;outline:none;color:rgb(68,71,70)"></=
+button><div id=3D"elptr_2" class=3D"gmail-tB5Jxf-M-X-ql-Jf" aria-labelledby=
+=3D"qhu9y" style=3D"overflow:visible"><button class=3D"gmail-pYTkkf-JX-I gm=
+ail-pYTkkf-JX-I-ql-ay5-ays gmail-Wsq5Cf" aria-label=3D"More message options=
+" id=3D"gmail-qhu9y" style=3D"background-image:initial;background-position:=
+initial;background-size:initial;background-repeat:initial;background-origin=
+:initial;background-clip:initial;border-width:medium;border-style:none;bord=
+er-color:currentcolor;display:inline-flex;line-height:inherit;outline:none;=
+color:rgb(68,71,70)"></button><div class=3D"gmail-gE gmail-iv gmail-gt" sty=
+le=3D"font-size:0.875rem;padding:20px 0px 0px;text-align:start;white-space:=
+normal"><br class=3D"gmail-Apple-interchange-newline"><table cellpadding=3D=
+"0" class=3D"gmail-cf gmail-gJ" style=3D"border-collapse:collapse;margin-to=
+p:0px;width:auto;font-size:0.875rem;display:block"><tbody style=3D"display:=
+block"><tr class=3D"gmail-acZ" style=3D"height:auto;display:flex"><td class=
+=3D"gmail-gF gmail-gK" style=3D"white-space:nowrap;padding:0px;vertical-ali=
+gn:top;width:986.361px;line-height:20px;display:block;max-height:20px"><tab=
+le cellpadding=3D"0" class=3D"gmail-cf gmail-ix" style=3D"border-collapse:c=
+ollapse;table-layout:fixed;width:986.361px"><tbody><tr><td class=3D"gmail-c=
+2" style=3D"display:flex"><h3 class=3D"gmail-iw gmail-gFxsud" style=3D"over=
+flow:hidden;font-size:0.75rem;font-weight:inherit;margin:inherit;text-overf=
+low:ellipsis;color:rgb(95,99,104);line-height:20px"><span class=3D"gmail-qu=
+ gmail-yKyxu" role=3D"gridcell" tabindex=3D"-1" aria-haspopup=3D"dialog" st=
+yle=3D"font-variant-ligatures:no-contextual;font-feature-settings:&quot;lig=
+a&quot; 0"><span name=3D"Sameer Thakur" class=3D"gmail-gD" style=3D"color:r=
+gb(31,31,31);font-size:0.875rem;font-weight:700;display:inline;vertical-ali=
+gn:top;line-height:20px"><span style=3D"vertical-align:top">Sameer Thakur</=
+span></span>=C2=A0<span class=3D"gmail-cfXrwd"></span><span class=3D"gmail-=
+go" style=3D"vertical-align:top;color:rgb(94,94,94)"><span aria-hidden=3D"t=
+rue">&lt;</span><a href=3D"mailto:stv242738@gmail.com">stv242738@gmail.com<=
+/a><span aria-hidden=3D"true">&gt;</span></span></span></h3><h3 class=3D"gm=
+ail-iw gmail-rapwed" style=3D"overflow:hidden;font-size:0.75rem;font-weight=
+:inherit;margin:inherit;text-overflow:ellipsis;color:rgb(95,99,104);line-he=
+ight:20px"></h3></td></tr></tbody></table></td><td class=3D"gmail-gH gmail-=
+VYc0jb" style=3D"text-align:right;white-space:nowrap;vertical-align:top;max=
+-height:20px;display:flex"><div class=3D"gmail-gK" style=3D"padding:0px;dis=
+play:flex"><span class=3D"gmail-g3" title=3D"Aug 16, 2026, 4:56=E2=80=AFPM"=
+ alt=3D"Aug 16, 2026, 4:56=E2=80=AFPM" role=3D"gridcell" tabindex=3D"-1" id=
+=3D"gmail-avWBGd-6" style=3D"vertical-align:top;margin:0px;font-size:0.75re=
+m;color:rgb(94,94,94);display:block;line-height:20px"><span id=3D"gmail-avW=
+BGd-7">4:56=E2=80=AFPM (16 minutes ago)</span></span><div class=3D"gmail-jv=
+Ijkd" id=3D"gmail-avWBGd-8" style=3D"line-height:0;height:20px;margin-left:=
+10px;padding:10px;text-align:center;width:20px"><div tabindex=3D"0" role=3D=
+"checkbox" aria-checked=3D"false" aria-label=3D"Not starred" class=3D"gmail=
+-zd gmail-SKW8Ab" id=3D"gmail-avWBGd-9" style=3D"display:inline-block;heigh=
+t:20px;outline:0px"><span class=3D"gmail-T-KT" id=3D"gmail-avWBGd-10" style=
+=3D"display:inline-flex;height:20px;width:20px;padding:0px;margin:0px;borde=
+r-width:medium;border-style:none;border-color:currentcolor;outline:none"></=
+span></div></div></div></td><td class=3D"gmail-gH" style=3D"text-align:righ=
+t;white-space:nowrap;vertical-align:top;display:flex"></td><td class=3D"gma=
+il-gH gmail-acX gmail-bAm gmail-VN9Psd" rowspan=3D"2" style=3D"text-align:r=
+ight;white-space:nowrap;vertical-align:top;display:inline-flex;max-height:2=
+0px"><div class=3D"gmail-X92YGb" id=3D"gmail-avWBGd-11"><button class=3D"gm=
+ail-pYTkkf-JX-I gmail-pYTkkf-JX-I-ql-ay5-ays gmail-R1Zuwf" id=3D"elptr_0" a=
+ria-label=3D"Add reaction" style=3D"background-image:initial;background-pos=
+ition:initial;background-size:initial;background-repeat:initial;background-=
+origin:initial;background-clip:initial;border-width:medium;border-style:non=
+e;border-color:currentcolor;display:inline-flex;line-height:inherit;outline=
+:none;color:rgb(68,71,70)"></button></div><button class=3D"gmail-pYTkkf-JX-=
+I gmail-pYTkkf-JX-I-ql-ay5-ays gmail-DILLkc" id=3D"elptr_1" aria-label=3D"R=
+eply" style=3D"background-image:initial;background-position:initial;backgro=
+und-size:initial;background-repeat:initial;background-origin:initial;backgr=
+ound-clip:initial;border-width:medium;border-style:none;border-color:curren=
+tcolor;display:inline-flex;line-height:inherit;outline:none;color:rgb(68,71=
+,70)"></button><div id=3D"elptr_2" class=3D"gmail-tB5Jxf-M-X-ql-Jf" aria-la=
+belledby=3D"qhu9y" style=3D"overflow:visible"><div><button class=3D"gmail-p=
+YTkkf-JX-I gmail-pYTkkf-JX-I-ql-ay5-ays gmail-Wsq5Cf" aria-label=3D"More me=
+ssage options" id=3D"gmail-qhu9y" style=3D"background-image:initial;backgro=
+und-position:initial;background-size:initial;background-repeat:initial;back=
+ground-origin:initial;background-clip:initial;border-width:medium;border-st=
+yle:none;border-color:currentcolor;display:inline-flex;line-height:inherit;=
+outline:none;color:rgb(68,71,70)"></button></div><div></div></div></td></tr=
+><tr class=3D"gmail-acZ gmail-xD" style=3D"height:auto;display:flex"><td co=
+lspan=3D"3"><table cellpadding=3D"0" class=3D"gmail-cf gmail-adz" style=3D"=
+border-collapse:collapse;table-layout:fixed;white-space:nowrap;width:1281.7=
+8px"><tbody><tr><td class=3D"gmail-ady" style=3D"overflow:visible;text-over=
+flow:ellipsis;display:flex;line-height:20px"><div class=3D"gmail-iw gmail-a=
+jw" style=3D"overflow:hidden;max-width:92%;display:inline-block"><span clas=
+s=3D"gmail-hb" style=3D"vertical-align:top;color:rgb(94,94,94);font-size:0.=
+75rem;line-height:20px">to=C2=A0<span name=3D"Sameer" class=3D"gmail-g2" st=
+yle=3D"vertical-align:top">Sameer</span></span></div><div aria-haspopup=3D"=
+true" class=3D"gmail-ajy" role=3D"button" tabindex=3D"0" id=3D"gmail-avWBGd=
+-13" aria-label=3D"Show details" style=3D"display:inline-flex;margin-left:4=
+px;vertical-align:top;border-width:medium;border-style:none;border-color:cu=
+rrentcolor;outline:none"><img class=3D"gmail-ajz" src=3D"https://mail.googl=
+e.com/mail/u/0/images/cleardot.gif" alt=3D"" style=3D"background: url(&quot=
+;https://www.gstatic.com/images/icons/material/system_gm/1x/arrow_drop_down=
+_black_20dp.png&quot;) 50% center / 20px no-repeat; cursor: pointer; paddin=
+g: 0px; vertical-align: baseline; height: 20px; width: 20px; border-width: =
+medium; border-style: none; border-color: currentcolor; border-image: none;=
+ margin: 0px 0px 0px auto; right: 0px; top: 0px; display: flex; opacity: 0.=
+71;"></div></td></tr></tbody></table></td></tr></tbody></table></div><div i=
+d=3D"gmail-:1hi" style=3D"font-size:medium;text-align:start;white-space:nor=
+mal"><div id=3D"gmail-:1hj"><div class=3D"gmail-KKSLrd"></div><div class=3D=
+"gmail-qQVYZb"></div></div><div class=3D"gmail-utdU2e" id=3D"gmail-avWBGd-1=
+4"></div><div class=3D"gmail-wl4W9b" style=3D"display:flex"></div></div><di=
+v class=3D"gmail-" style=3D"font-size:medium;text-align:start;white-space:n=
+ormal"><div class=3D"gmail-aHl" id=3D"gmail-avWBGd-15" style=3D""></div><di=
+v id=3D"gmail-:1ht" tabindex=3D"-1"></div><div class=3D"gmail-ii gmail-gt" =
+id=3D"gmail-:1hl" style=3D"direction:ltr;margin:8px 0px 0px;padding:0px;fon=
+t-size:0.875rem;overflow-x:hidden"><div class=3D"gmail-a3s gmail-aiL" id=3D=
+"gmail-:1hk" style=3D"direction:ltr;font-style:normal;font-variant:normal;f=
+ont-size-adjust:none;font-kerning:auto;font-feature-settings:normal;font-st=
+retch:normal;font-size:small;line-height:1.5;font-family:Arial,Helvetica,sa=
+ns-serif;overflow:auto hidden"><div id=3D"gmail-avWBGd-18"><div dir=3D"ltr"=
+>Dear Customer,<br><br>Your account will be suspended within 24 hours.<br><=
+br>Please verify your account immediately.<br><br>Please enter your usernam=
+e and password to continue.<br><br><a href=3D"http://paytm-security-example=
+.com/login" target=3D"_blank">http://paytm-security-example.com/login</a><b=
+r><br>Regards,<br>Security Team</div></div></div></div></div><table cellpad=
+ding=3D"0" class=3D"gmail-cf gmail-adz" style=3D"font-size:0.875rem;backgro=
+und-color:transparent;border-collapse:collapse;table-layout:fixed;width:128=
+1.78px"><tbody></tbody></table></div></td></tr></tbody></table></div><div i=
+d=3D"gmail-:1hi" style=3D"font-family:&quot;Google Sans&quot;,Roboto,Roboto=
+Draft,Helvetica,Arial,sans-serif;font-size:medium"><div id=3D"gmail-:1hj"><=
+div class=3D"gmail-KKSLrd"></div><div class=3D"gmail-qQVYZb"></div></div><d=
+iv class=3D"gmail-utdU2e" id=3D"gmail-avWBGd-14"></div><div class=3D"gmail-=
+wl4W9b" style=3D"display:flex"></div></div><div class=3D"gmail-" style=3D"f=
+ont-family:&quot;Google Sans&quot;,Roboto,RobotoDraft,Helvetica,Arial,sans-=
+serif;font-size:medium"><div class=3D"gmail-aHl" id=3D"gmail-avWBGd-15" sty=
+le=3D""></div><div id=3D"gmail-:1ht" tabindex=3D"-1"></div><div class=3D"gm=
+ail-ii gmail-gt" id=3D"gmail-:1hl" style=3D"direction:ltr;margin:8px 0px 0p=
+x;padding:0px;font-size:0.875rem;overflow-x:hidden"><div class=3D"gmail-a3s=
+ gmail-aiL" id=3D"gmail-:1hk" style=3D"direction:ltr;font-style:normal;font=
+-variant:normal;font-size-adjust:none;font-kerning:auto;font-feature-settin=
+gs:normal;font-stretch:normal;font-size:small;line-height:1.5;font-family:A=
+rial,Helvetica,sans-serif;overflow:auto hidden"><div id=3D"gmail-avWBGd-18"=
+><div dir=3D"ltr">Dear Customer,<br><br>Your account will be suspended with=
+in 24 hours.<br><br>Please verify your account immediately.<br><br>Please e=
+nter your username and password to continue.<br><br><a href=3D"http://paytm=
+-security-example.com/login" target=3D"_blank">http://paytm-security-exampl=
+e.com/login</a><br><br>Regards,<br>Security Team</div></div></div></div></d=
+iv><div dir=3D"auto"></div>
+</div>
+
+--0000000000001b4d830659289163--

@@ -1,0 +1,49 @@
+{
+    "timestamp": "2026-08-16T15:24:46",
+    "email": {
+        "sender": "Cisco Networking Academy <netacademail@external.cisco.com>",
+        "receiver": "sameerthakur3490@gmail.com",
+        "subject": "NetAcad Student Newsletter | July 2026",
+        "message_id": "19faa42f46f37e2f"
+    },
+    "decision": {
+        "risk_score": 36,
+        "risk_level": "MEDIUM",
+        "decision": "SUSPICIOUS",
+        "confidence": "HIGH",
+        "recommended_action": "WARN USER",
+        "component_scores": {
+            "sender": 0,
+            "url": 15,
+            "content": 20,
+            "attachment": 0
+        },
+        "critical_indicators": 14,
+        "reasons": [
+            "Suspicious URL: URL does not use HTTPS",
+            "Suspicious URL: URL does not use HTTPS",
+            "Suspicious URL: URL does not use HTTPS",
+            "Suspicious URL: URL does not use HTTPS",
+            "Suspicious URL: URL does not use HTTPS",
+            "Suspicious URL: URL does not use HTTPS",
+            "Suspicious URL: URL does not use HTTPS",
+            "Suspicious URL: URL does not use HTTPS",
+            "Suspicious URL: URL does not use HTTPS",
+            "Suspicious URL: URL does not use HTTPS",
+            "Suspicious URL: URL does not use HTTPS",
+            "Suspicious URL: URL does not use HTTPS",
+            "Suspicious URL: URL does not use HTTPS",
+            "Suspicious URL: URL does not use HTTPS",
+            "Financial request detected"
+        ]
+    },
+    "actions": [
+        "Security notification created"
+    ],
+    "gmail_action": {
+        "quarantine": false,
+        "label": "",
+        "inbox_removed": false,
+        "error": ""
+    }
+}

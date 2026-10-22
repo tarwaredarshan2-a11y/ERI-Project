@@ -1,0 +1,36 @@
+{
+    "timestamp": "2026-08-18T15:00:37",
+    "email": {
+        "sender": "Sameer Thakur <stv242738@gmail.com>",
+        "receiver": "Sameer Thakur <sameerthakur3490@gmail.com>",
+        "subject": "Account Verification Needed",
+        "message_id": "1a00f4d4abc843e3"
+    },
+    "decision": {
+        "risk_score": 31,
+        "risk_level": "MEDIUM",
+        "decision": "SUSPICIOUS",
+        "confidence": "LOW",
+        "recommended_action": "WARN USER",
+        "component_scores": {
+            "sender": 0,
+            "url": 0,
+            "content": 45,
+            "attachment": 0
+        },
+        "critical_indicators": 2,
+        "reasons": [
+            "Credential request detected",
+            "Account verification request detected"
+        ]
+    },
+    "actions": [
+        "Security notification created"
+    ],
+    "gmail_action": {
+        "quarantine": false,
+        "label": "",
+        "inbox_removed": false,
+        "error": ""
+    }
+}

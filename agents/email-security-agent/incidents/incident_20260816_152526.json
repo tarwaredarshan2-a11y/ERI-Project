@@ -1,0 +1,35 @@
+{
+    "timestamp": "2026-08-16T15:25:26",
+    "email": {
+        "sender": "\"Samara G. (Freelancer)\" <messages@notifications.freelancer.com>",
+        "receiver": "sameerthakur3490@gmail.com",
+        "subject": "Re: Samara G.",
+        "message_id": "19f84e671e26f7bc"
+    },
+    "decision": {
+        "risk_score": 5,
+        "risk_level": "LOW",
+        "decision": "LIKELY SAFE",
+        "confidence": "MEDIUM",
+        "recommended_action": "ALLOW",
+        "component_scores": {
+            "sender": 0,
+            "url": 20,
+            "content": 0,
+            "attachment": 0
+        },
+        "critical_indicators": 0,
+        "reasons": [
+            "Suspicious URL: Suspicious keywords detected: login",
+            "Suspicious URL: Suspicious keywords detected: login",
+            "Suspicious URL: URL contains @ symbol"
+        ]
+    },
+    "actions": [],
+    "gmail_action": {
+        "quarantine": false,
+        "label": "",
+        "inbox_removed": false,
+        "error": ""
+    }
+}

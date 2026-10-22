@@ -1,0 +1,34 @@
+{
+    "timestamp": "2026-08-16T15:25:30",
+    "email": {
+        "sender": "OpenAI <noreply@tm.openai.com>",
+        "receiver": "sameerthakur3490@gmail.com",
+        "subject": "New sign-in to your OpenAI account",
+        "message_id": "19f7b6ebc3db229d"
+    },
+    "decision": {
+        "risk_score": 4,
+        "risk_level": "LOW",
+        "decision": "LIKELY SAFE",
+        "confidence": "LOW",
+        "recommended_action": "ALLOW",
+        "component_scores": {
+            "sender": 0,
+            "url": 15,
+            "content": 0,
+            "attachment": 0
+        },
+        "critical_indicators": 0,
+        "reasons": [
+            "Suspicious URL: Domain contains multiple hyphens",
+            "Suspicious URL: Domain contains multiple hyphens"
+        ]
+    },
+    "actions": [],
+    "gmail_action": {
+        "quarantine": false,
+        "label": "",
+        "inbox_removed": false,
+        "error": ""
+    }
+}

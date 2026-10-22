@@ -1,0 +1,31 @@
+{
+    "timestamp": "2026-08-18T15:00:38",
+    "email": {
+        "sender": "Sameer Thakur <stv242738@gmail.com>",
+        "receiver": "Sameer Thakur <sameerthakur3490@gmail.com>",
+        "subject": "Project Meeting Schedule",
+        "message_id": "1a00f4cbc11e4dba"
+    },
+    "decision": {
+        "risk_score": 0,
+        "risk_level": "LOW",
+        "decision": "LIKELY SAFE",
+        "confidence": "LOW",
+        "recommended_action": "ALLOW",
+        "component_scores": {
+            "sender": 0,
+            "url": 0,
+            "content": 0,
+            "attachment": 0
+        },
+        "critical_indicators": 0,
+        "reasons": []
+    },
+    "actions": [],
+    "gmail_action": {
+        "quarantine": false,
+        "label": "",
+        "inbox_removed": false,
+        "error": ""
+    }
+}

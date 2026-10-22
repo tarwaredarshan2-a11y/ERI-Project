@@ -1,0 +1,34 @@
+{
+    "timestamp": "2026-08-16T15:57:24",
+    "email": {
+        "sender": "Upstox <donotreply@transactions.upstox.com>",
+        "receiver": "SAMEER NAMDEOTHAKUR <sameerthakur3490@gmail.com>",
+        "subject": "Weekly Funds Statement",
+        "message_id": "19f7a066b74764cc"
+    },
+    "decision": {
+        "risk_score": 23,
+        "risk_level": "LOW",
+        "decision": "LIKELY SAFE",
+        "confidence": "LOW",
+        "recommended_action": "ALLOW",
+        "component_scores": {
+            "sender": 0,
+            "url": 0,
+            "content": 50,
+            "attachment": 0
+        },
+        "critical_indicators": 1,
+        "reasons": [
+            "Credential request detected",
+            "Financial request detected"
+        ]
+    },
+    "actions": [],
+    "gmail_action": {
+        "quarantine": false,
+        "label": "",
+        "inbox_removed": false,
+        "error": ""
+    }
+}

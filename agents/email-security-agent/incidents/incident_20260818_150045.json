@@ -1,0 +1,43 @@
+{
+    "timestamp": "2026-08-18T15:00:42",
+    "email": {
+        "sender": "Sameer Thakur <stv242738@gmail.com>",
+        "receiver": "Sameer Thakur <sameerthakur3490@gmail.com>",
+        "subject": "URGENT SECURITY ALERT - Verify Your Account",
+        "message_id": "1a00a76af7bf15d5"
+    },
+    "decision": {
+        "risk_score": 66,
+        "risk_level": "HIGH",
+        "decision": "LIKELY PHISHING",
+        "confidence": "HIGH",
+        "recommended_action": "QUARANTINE",
+        "component_scores": {
+            "sender": 0,
+            "url": 45,
+            "content": 85,
+            "attachment": 0
+        },
+        "critical_indicators": 4,
+        "reasons": [
+            "Suspicious URL: URL does not use HTTPS",
+            "Suspicious URL: Suspicious keywords detected: login, security",
+            "Suspicious URL: Domain contains multiple hyphens",
+            "Urgent language detected",
+            "Credential request detected",
+            "Threat or account suspension language detected",
+            "Account verification request detected"
+        ]
+    },
+    "actions": [
+        "Email copied to quarantine: quarantine\\tmpvzpe9903.eml",
+        "Gmail message moved to PHISHING QUARANTINE",
+        "Security notification created"
+    ],
+    "gmail_action": {
+        "quarantine": true,
+        "label": "PHISHING QUARANTINE",
+        "inbox_removed": true,
+        "error": ""
+    }
+}

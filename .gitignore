@@ -1,0 +1,60 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.p12
+secrets/
+.env.local
+credentials.json
+token.json
+client_secret*.json
+*_state.json
+.streamlit/secrets.toml
+
+# Python bytecode and caches
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+**/.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+*.egg-info/
+build/
+dist/
+
+# Virtual environments (root and nested agents)
+venv/
+**/venv/
+.venv/
+**/.venv/
+env/
+**/env/
+
+# OS and Editor metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+**/.vscode/
+.idea/
+**/.idea/
+
+# Output and temporary artifacts
+eri-reports/
+eri-output/
+*.tmp
+temp_*
+live_c2_threat_event.json
+live_host_sockets.json
+
+# Whitelist tracked sample fixtures
+!agents/email-security-agent/data/data/*.eml
+!agents/log-security-agent/logs.txt
+!agents/file-security-agent/samples/*.txt

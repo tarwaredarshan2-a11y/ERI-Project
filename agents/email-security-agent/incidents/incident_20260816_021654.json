@@ -1,0 +1,26 @@
+{
+    "timestamp": "2026-08-16T02:16:54",
+    "email": {
+        "sender": "",
+        "receiver": "",
+        "subject": ""
+    },
+    "decision": {
+        "risk_score": 6,
+        "risk_level": "LOW",
+        "decision": "LIKELY SAFE",
+        "confidence": "LOW",
+        "recommended_action": "ALLOW",
+        "component_scores": {
+            "sender": 30,
+            "url": 0,
+            "content": 0,
+            "attachment": 0
+        },
+        "critical_indicators": 0,
+        "reasons": [
+            "Suspicious sender: Invalid sender email format"
+        ]
+    },
+    "actions": []
+}

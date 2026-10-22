@@ -1,0 +1,18 @@
+From: Paytm Security <security@paytm-security-example.com>
+To: user@example.com
+Subject: URGENT! Verify Your Account
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Dear Customer,
+
+Your account will be suspended within 24 hours.
+
+Please verify your account immediately by clicking the link below:
+
+http://paytm-security-example.com/login
+
+Please enter your username and password to continue.
+
+Regards,
+Security Team

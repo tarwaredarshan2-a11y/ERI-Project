@@ -1,0 +1,31 @@
+{
+    "timestamp": "2026-08-17T16:00:08",
+    "email": {
+        "sender": "Upstox <noreply@campaigns.upstox.com>",
+        "receiver": "sameerthakur3490@gmail.com",
+        "subject": "This is what you need for Budget Day \u2b50",
+        "message_id": ""
+    },
+    "decision": {
+        "risk_score": 0,
+        "risk_level": "LOW",
+        "decision": "LIKELY SAFE",
+        "confidence": "LOW",
+        "recommended_action": "ALLOW",
+        "component_scores": {
+            "sender": 0,
+            "url": 0,
+            "content": 0,
+            "attachment": 0
+        },
+        "critical_indicators": 0,
+        "reasons": []
+    },
+    "actions": [],
+    "gmail_action": {
+        "quarantine": false,
+        "label": "",
+        "inbox_removed": false,
+        "error": ""
+    }
+}
