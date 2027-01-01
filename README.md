@@ -1,8 +1,8 @@
 # ERI — Evidence-based Risk Intelligence
 
-ERI is an enterprise cybersecurity investigation and multi-agent correlation platform designed as a third-year engineering demonstration. It coordinates four specialist agents: **Email Security**, **File Security**, **Network Security**, and **Log Security**. A central orchestrator routes artifacts based on modality and content, preserves granular findings with cryptographic provenance, prevents duplicate or unbounded execution, correlates explicit cross-agent indicators, and generates an explainable assessment with strictly separated dimensions.
+ERI is a student cybersecurity project that combines local artifact analysis with a Streamlit investigation console. It routes supported email, file, network, and log artifacts to specialist analyzers and presents their findings with evidence and correlations. Its detection logic is a prototype and should not be treated as a production security product.
 
-ERI features both **Offline Forensic Artifact Ingestion** and a **Live Autonomous System Surveillance Watchdog (Online)** that audits real-time host socket connections, detects active process threats, and correlates live network traffic without detonating malware or disrupting services.
+The console can take a one-time snapshot of host network sockets and analyze it when requested. It does not provide continuous background monitoring or an external live threat-intelligence service. Artifact analysis is local; files are inspected statically and are not executed.
 
 ---
 
@@ -12,7 +12,7 @@ ERI features both **Offline Forensic Artifact Ingestion** and a **Live Autonomou
   - `orchestrator.py`: Bounded orchestrator, agent selection, execution bounds, and report synthesis.
   - `investigation_state.py`: In-memory state tracking, duplicate suppression, and structured execution trace (`trigger`, `reason`, `target_agent`, `action`, `outcome`, `duration_ms`, `supporting_evidence`).
   - `correlation.py`: Explicit typed entity matching, temporal proximity correlation, and Graphviz DOT visualization generation.
-  - `live_monitor.py`: Real-time system socket inspector (`psutil`), process-to-network threat correlator, and autonomous telemetry drop watcher.
+  - `live_monitor.py`: Host socket snapshot and a polling helper for telemetry files; the helper is not wired into the console as a background service.
   - `pcap_parser.py`: Pure-Python zero-dependency PCAP/PCAPNG packet parser, flow aggregation, mathematical beaconing detection (mean interval, jitter %), DNS query entropy extraction, and offline IP threat intelligence.
   - `log_analyzer.py`: Deterministic local authentication log analyzer, brute-force attack detector, and entity extractor.
   - `demo_cases.py`: Built-in realistic demonstration presets for rapid presentation defense.
@@ -20,7 +20,7 @@ ERI features both **Offline Forensic Artifact Ingestion** and a **Live Autonomou
   - `cli.py`: Reporting CLI.
 - `integrations/`: Thin adapters for specialist agents (`email_adapter.py`, `file_adapter.py`, `network_adapter.py`, `log_adapter.py`).
 - `agents/`: Preserved specialist-agent projects (`email-security-agent`, `file-security-agent`, `network-security-agent`, `log-security-agent`).
-- `eri_app.py`: Unified Streamlit interface redesigned following the **IBM Carbon Design System** (Dark Gray 100 Theme).
+- `eri_app.py`: Streamlit interface with a Carbon-inspired dark theme.
 
 ```text
 ERI_Project/
@@ -58,7 +58,7 @@ ERI_Project/
 
 | Modality / Mode | Specialist Agent & Capabilities | Real-Time / Follow-Up Behavior |
 | :--- | :--- | :--- |
-| **Live Host Sockets (Online)** | **Live Autonomous Watchdog (`eri_core/live_monitor.py`)**: Continuously monitors active system network sockets (`psutil`), maps active processes (browser, IDE, background daemons) to external endpoints, and evaluates threat posture. | Identifies unverified external connections, compares against threat intelligence, and triggers an autonomous ERI multi-agent audit on demand. |
+| **Host Socket Snapshot** | Reads the host's current network sockets and associates available process names using `psutil`. | A user can request analysis of the current snapshot. Local indicators are heuristic; this is not continuous monitoring or an external reputation lookup. |
 | **Email (`.eml`)** | **Email Security Agent**: MIME header inspection, SPF/DKIM heuristic checks, body URL extraction, and attachment metadata risk scoring. | Flagged attachments are extracted in memory (no disk execution) and automatically routed to the **File Security Agent**. |
 | **File (`.exe`, `.pdf`, `.docx`, `.zip`, scripts)** | **File Security Agent**: Static forensic analysis (PE headers, PDF active tags, Office macros, entropy, byte signatures). Excludes synthetic sandbox/intel data from evidence. | Extracted IOCs (hashes, C2 IPs, domains) are preserved for cross-agent correlation. |
 | **Network (`.pcap`, `.pcapng`, `.json`)** | **Network Security Agent**: Genuine binary PCAP parsing, TCP/UDP flow reconstruction, beaconing detection with mean interval and jitter standard deviation, DNS query extraction, and IP reputation. Synthetic JSON mode supports local Ollama models. | Identifies external C2 destinations and internal infected talkers. |
@@ -66,13 +66,11 @@ ERI_Project/
 
 ---
 
-## Real-Time Online Detection (Autonomous Watchdog)
+## Host Socket Snapshot
 
-The console features a dedicated **Live System Surveillance & Autonomous Watchdog** panel:
-- **Active Connection Auditing:** Inspects active TCP/UDP sockets on the machine, identifying remote destinations, port numbers, connection states, and initiating process names (e.g. `Code.exe`, `msedge.exe`, background services).
-- **Online Threat Matching:** Automatically cross-checks remote endpoints against threat intelligence indicators (Cobalt Strike C2, botnet staging IPs, non-standard outbound ports).
-- **One-Click Live Audit:** Click **`🌐 RUN LIVE ONLINE NETWORK AUDIT`** to convert the machine's live connection state into an investigation artifact, dispatch the orchestrator, and populate the multi-agent console in real time.
-- **Simulate Adversary Beacon Event:** Click **`🚨 SIMULATE LIVE ADVERSARY C2 BEACON EVENT`** to inject a live active callback beacon and showcase real-time multi-agent detection during your defense.
+The dashboard reads a one-time snapshot of sockets visible to the current process when the page renders. The **Analyze current snapshot** action sends that captured data through the local investigation pipeline. Access to process and socket details depends on operating-system permissions.
+
+The **Simulate suspicious connection (demo)** action inserts a synthetic record for demonstration; it does not create network traffic or indicate a real host compromise. Port and address checks are local heuristics, not online threat-intelligence queries. The telemetry directory polling helper is not started by the dashboard.
 
 ---
 
@@ -90,12 +88,12 @@ The unified interface includes four 1-click demonstration presets:
 
 ---
 
-## IBM Carbon Design System Console
+## Streamlit Interface
 
-The web interface in `eri_app.py` follows IBM Carbon principles:
+The web interface in `eri_app.py` uses a Carbon-inspired dark theme:
 - **Carbon Dark Gray 100 Theme**: Strict high-contrast styling (`#161616`, `#262626`, `#393939`), 0px border radius, and Carbon color tokens (`#0f62fe` Blue, `#24a148` Green, `#f1c21b` Yellow, `#da1e28` Red).
 - **Workspace Navigation**:
-  - `⚡ 1. Investigation Hub`: Live online socket metrics, 1-click defense presets, custom artifact staging, and pipeline summary.
+  - `⚡ 1. Investigation Hub`: Current host socket snapshot, demonstration presets, custom artifact staging, and pipeline summary.
   - `📋 2. Execution Trace`: Deterministic audit trail (`Trigger` → `Target Agent` → `Reason` → `Action` → `Outcome` → `Duration` → `Supporting Evidence`).
   - `🔍 3. Evidence Explorer`: Filterable table with full provenance deep inspector drawer.
   - `🌐 4. Correlation Graph`: Interactive Graphviz relationship diagram visualizing evidence nodes, entity nodes, and shared links.
@@ -138,11 +136,10 @@ python -m eri_core.cli auth.log --kind log --allow-local-analysis
 
 ## Test Suite
 
-Run the full pytest suite (32 comprehensive backend tests):
+Run the test suite:
 ```powershell
 python -m pytest tests -q
 ```
-All 32 tests pass in ~1.2 seconds.
 
 ---
 

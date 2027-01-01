@@ -1,7 +1,6 @@
 """ERI — Evidence-based Risk Intelligence.
 
-Unified Enterprise Security Operations Console.
-Designed following IBM Carbon Design System principles.
+Student investigation console with a Carbon-inspired dark theme.
 """
 
 from __future__ import annotations
@@ -64,7 +63,7 @@ st.set_page_config(
     initial_sidebar_state="expanded",
 )
 
-# IBM Carbon Design System CSS (Dark Gray 100 Theme)
+# Carbon-inspired dark theme
 st.markdown(
     """
     <style>
@@ -409,35 +408,46 @@ with tab_dispatch:
 
     st.markdown("<br>", unsafe_allow_html=True)
 
-    # 🟢 LIVE SYSTEM SURVEILLANCE & REAL-TIME AUDIT
+    # Host socket snapshot
     with st.container(border=True):
         st.markdown(
             """
             <div style="display: flex; justify-content: space-between; align-items: center;">
                 <div class="mono" style="font-size: 0.72rem; color: #24a148; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase;">
-                    🟢 LIVE SYSTEM SURVEILLANCE & AUTONOMOUS WATCHDOG (ONLINE)
+                    HOST SOCKET SNAPSHOT
                 </div>
-                <span class="cds--tag cds--tag--green">REAL-TIME SENSOR ACTIVE</span>
+                <span class="cds--tag cds--tag--green">CURRENT PAGE SNAPSHOT</span>
             </div>
             <div style="font-size: 0.82rem; color: #c6c6c6; margin-top: 0.25rem; margin-bottom: 0.75rem;">
-                Continuous inspection of real-time outbound host sockets, active process communication, and live threat correlation.
+                Displays sockets visible to this process. Analysis is user-triggered and uses local heuristic indicators.
             </div>
             """,
             unsafe_allow_html=True,
         )
-        live_conns = get_live_system_connections(limit=25)
+        snapshot_error = None
+        try:
+            live_conns = get_live_system_connections(limit=25)
+        except RuntimeError as error:
+            live_conns = []
+            snapshot_error = error
+            st.warning(str(error))
+
         active_ext_count = len({c.remote_ip for c in live_conns if not c.is_private})
         active_proc_names = sorted(list({c.process_name for c in live_conns}))
 
         live_metric_col1, live_metric_col2, live_metric_col3 = st.columns(3)
-        live_metric_col1.metric("ACTIVE HOST CONNECTIONS", len(live_conns))
-        live_metric_col2.metric("EXTERNAL REMOTE HOSTS", active_ext_count)
-        live_metric_col3.metric("MONITORED PROCESSES", len(active_proc_names))
+        live_metric_col1.metric("ACTIVE HOST CONNECTIONS", len(live_conns) if snapshot_error is None else "Unavailable")
+        live_metric_col2.metric("EXTERNAL REMOTE HOSTS", active_ext_count if snapshot_error is None else "Unavailable")
+        live_metric_col3.metric("PROCESS NAMES", len(active_proc_names) if snapshot_error is None else "Unavailable")
 
         live_btn_col1, live_btn_col2 = st.columns(2)
         with live_btn_col1:
-            if st.button("🌐 RUN LIVE ONLINE NETWORK AUDIT", type="primary", use_container_width=True):
-                # Build artifact from real live active system sockets
+            if st.button(
+                "Analyze current snapshot",
+                type="primary",
+                use_container_width=True,
+                disabled=snapshot_error is not None,
+            ):
                 payload = build_live_network_artifact(live_conns)
                 with tempfile.TemporaryDirectory(prefix="eri-live-") as tdir:
                     tpath = Path(tdir) / "live_host_sockets.json"
@@ -452,8 +462,7 @@ with tab_dispatch:
                 st.rerun()
 
         with live_btn_col2:
-            if st.button("🚨 SIMULATE LIVE ADVERSARY C2 BEACON EVENT", use_container_width=True):
-                # Inject a live suspicious C2 beacon from an active system process
+            if st.button("Simulate suspicious connection (demo)", use_container_width=True):
                 injected_conns = list(live_conns)
                 injected_conns.insert(
                     0,
@@ -498,7 +507,11 @@ with tab_dispatch:
             if conn_table:
                 st.dataframe(conn_table, hide_index=True, use_container_width=True)
             else:
-                st.caption("No non-loopback sockets currently established.")
+                st.caption(
+                    "Snapshot unavailable; see the warning above."
+                    if snapshot_error is not None
+                    else "No non-loopback sockets currently established."
+                )
 
     st.markdown("<br>", unsafe_allow_html=True)
 

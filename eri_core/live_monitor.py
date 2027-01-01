@@ -1,20 +1,8 @@
-"""Live autonomous security watchdog & real-time telemetry monitor for ERI.
-
-Enables ERI to operate as a real-world continuous security monitoring platform:
-1. Live Network Connection Inspector: monitors real-time active system sockets (psutil).
-2. Live Process-to-Network Threat Correlator: maps active processes to external IP endpoints.
-3. Live Telemetry Drop Ingestor: continuously watches `data/live_telemetry/` for auto-ingestion.
-4. Autonomous Investigation Dispatcher: triggers ERI multi-agent investigations on anomalies.
-"""
+"""Host socket snapshots and a polling helper for local telemetry files."""
 
 from __future__ import annotations
 
-import json
-import os
-import socket
-import threading
-import time
-from dataclasses import asdict, dataclass, field
+from dataclasses import dataclass
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
@@ -44,12 +32,14 @@ class LiveConnectionRecord:
 
 
 def get_live_system_connections(limit: int = 50) -> list[LiveConnectionRecord]:
-    """Inspect active system sockets, resolving process names and external IP destinations."""
+    """Inspect visible system sockets and resolve process names where permitted."""
     records: list[LiveConnectionRecord] = []
     try:
         raw_conns = psutil.net_connections(kind="inet")
-    except Exception as e:
-        return []
+    except (psutil.Error, OSError, NotImplementedError) as error:
+        raise RuntimeError(
+            "Unable to inspect host network connections; check operating-system permissions and psutil support."
+        ) from error
 
     for conn in raw_conns:
         if not conn.raddr:
@@ -111,19 +101,9 @@ def get_live_system_connections(limit: int = 50) -> list[LiveConnectionRecord]:
 def build_live_network_artifact(connections: list[LiveConnectionRecord]) -> dict[str, Any]:
     """Convert live observed connections into an ERI-compatible network investigation payload."""
     unique_remotes = sorted({c.remote_ip for c in connections if not c.is_private})
-    suspicious_conns = [c for c in connections if c.is_suspicious]
-
-    primary_target = (
-        suspicious_conns[0].remote_ip if suspicious_conns
-        else (unique_remotes[0] if unique_remotes else "127.0.0.1")
-    )
 
     payload = {
-        "host": "192.168.1.100",  # Local host identifier
-        "destination": primary_target,
         "connections": len(connections),
-        "protocol": "TCP/TLS",
-        "interval_minutes": 1,
         "monitored_live_connections": [
             {
                 "process": c.process_name,
@@ -144,12 +124,11 @@ def build_live_network_artifact(connections: list[LiveConnectionRecord]) -> dict
 
 
 class AutonomousTelemetryWatcher:
-    """Monitors `data/live_telemetry/` directory for automatic artifact ingestion."""
+    """Poll a directory for telemetry files that have not yet been returned."""
 
     def __init__(self, watch_dir: str | Path | None = None) -> None:
         self.watch_dir = Path(watch_dir) if watch_dir else Path(__file__).resolve().parents[1] / "data" / "live_telemetry"
         self.watch_dir.mkdir(parents=True, exist_ok=True)
-        self._stop_event = threading.Event()
         self._processed_files: set[str] = set()
 
     def check_for_new_artifacts(self) -> list[Path]:
