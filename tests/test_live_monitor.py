@@ -3,6 +3,9 @@
 import json
 from pathlib import Path
 
+import psutil
+import pytest
+
 from eri_core.live_monitor import (
     LiveConnectionRecord,
     build_live_network_artifact,
@@ -20,6 +23,16 @@ def test_get_live_system_connections():
         assert isinstance(conns[0], LiveConnectionRecord)
         assert hasattr(conns[0], "process_name")
         assert hasattr(conns[0], "remote_ip")
+
+
+def test_get_live_system_connections_reports_permission_errors(monkeypatch):
+    def deny_connections(**kwargs):
+        raise psutil.AccessDenied()
+
+    monkeypatch.setattr("eri_core.live_monitor.psutil.net_connections", deny_connections)
+
+    with pytest.raises(RuntimeError, match="Unable to inspect host network connections"):
+        get_live_system_connections()
 
 
 def test_build_live_network_artifact():
@@ -50,7 +63,10 @@ def test_build_live_network_artifact():
     ]
     artifact = build_live_network_artifact(mock_conns)
     assert artifact["live_telemetry"] is True
-    assert artifact["destination"] == "185.220.101.7"
+    assert "host" not in artifact
+    assert "destination" not in artifact
+    assert "protocol" not in artifact
+    assert "interval_minutes" not in artifact
     assert "suspicious_updater.exe" in artifact["active_processes"]
 
 
